@@ -1,0 +1,1470 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CIS-DF Master Quiz</title>
+    <meta name="description"
+        content="ServiceNow CIS-DF Practice Quiz with 389+ questions, weak point analysis, and detailed explanations">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box
+        }
+
+        :root {
+            --bg: #0f1117;
+            --surface: #1a1d27;
+            --card: #222533;
+            --border: #2e3347;
+            --text: #e4e6f0;
+            --muted: #8b8fa8;
+            --accent: #7c5cfc;
+            --accent2: #6444e6;
+            --accent-glow: rgba(124, 92, 252, .15);
+            --accent-soft: rgba(124, 92, 252, .08);
+            --green: #22c55e;
+            --green-bg: rgba(34, 197, 94, .1);
+            --green-border: rgba(34, 197, 94, .3);
+            --red: #ef4444;
+            --red-bg: rgba(239, 68, 68, .1);
+            --red-border: rgba(239, 68, 68, .3);
+            --yellow: #f59e0b;
+            --yellow-bg: rgba(245, 158, 11, .1);
+            --radius: 10px;
+            --font: 'Inter', system-ui, -apple-system, sans-serif;
+        }
+
+        [data-theme="light"] {
+            --bg: #f0f2f8;
+            --surface: #fff;
+            --card: #fff;
+            --border: #e2e5ef;
+            --text: #1e2030;
+            --muted: #6b7094;
+            --accent-glow: rgba(124, 92, 252, .08);
+            --accent-soft: rgba(124, 92, 252, .04);
+            --green-bg: rgba(34, 197, 94, .08);
+            --red-bg: rgba(239, 68, 68, .06);
+            --yellow-bg: rgba(245, 158, 11, .06);
+        }
+
+        [data-theme="ocean"] {
+            --bg: #0a192f;
+            --surface: #112240;
+            --card: #1d3557;
+            --border: #264773;
+            --text: #ccd6f6;
+            --muted: #8892b0;
+            --accent: #64ffda;
+            --accent2: #4ce0c0;
+            --accent-glow: rgba(100, 255, 218, .1);
+            --accent-soft: rgba(100, 255, 218, .05);
+        }
+
+        [data-theme="rose"] {
+            --bg: #1a1020;
+            --surface: #261832;
+            --card: #2d1f3d;
+            --border: #4a2d5e;
+            --text: #f0e6f6;
+            --muted: #a890b8;
+            --accent: #f472b6;
+            --accent2: #ec4899;
+            --accent-glow: rgba(244, 114, 182, .12);
+            --accent-soft: rgba(244, 114, 182, .06);
+        }
+
+        body {
+            font-family: var(--font);
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.5;
+            min-height: 100vh;
+            transition: background .3s, color .3s
+        }
+
+        a {
+            color: var(--accent)
+        }
+
+        /* HEADER */
+        .header {
+            background: var(--surface);
+            border-bottom: 1px solid var(--border);
+            padding: 16px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px)
+        }
+
+        .header-inner {
+            max-width: 960px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px
+        }
+
+        .logo-icon {
+            width: 36px;
+            height: 36px;
+            background: linear-gradient(135deg, var(--accent), var(--accent2));
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            color: #fff;
+            font-weight: 800
+        }
+
+        .logo h1 {
+            font-size: 1.1em;
+            font-weight: 800;
+            letter-spacing: -.02em
+        }
+
+        .total-badge {
+            background: var(--accent);
+            color: #fff;
+            font-size: .7em;
+            font-weight: 700;
+            padding: 3px 10px;
+            border-radius: 20px;
+            letter-spacing: .03em
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 8px
+        }
+
+        .icon-btn {
+            background: var(--card);
+            border: 1px solid var(--border);
+            color: var(--muted);
+            width: 36px;
+            height: 36px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            font-size: 1em;
+            transition: all .2s
+        }
+
+        .icon-btn:hover {
+            color: var(--accent);
+            border-color: var(--accent);
+            background: var(--accent-glow)
+        }
+
+        /* CONTROLS */
+        .controls {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 16px 20px 0
+        }
+
+        .controls-row {
+            display: flex;
+            gap: 10px;
+            align-items: end;
+            flex-wrap: wrap
+        }
+
+        .field {
+            display: flex;
+            flex-direction: column;
+            gap: 4px
+        }
+
+        .field label {
+            font-size: .7em;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: .06em;
+            color: var(--muted)
+        }
+
+        select,
+        input[type="number"] {
+            font-family: var(--font);
+            font-size: .85em;
+            font-weight: 600;
+            padding: 9px 14px;
+            background: var(--card);
+            color: var(--text);
+            border: 1px solid var(--border);
+            border-radius: var(--radius);
+            outline: none;
+            transition: border .2s;
+            -webkit-appearance: none;
+            appearance: none
+        }
+
+        select {
+            padding-right: 32px;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%238b8fa8' stroke-width='3'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E");
+            background-repeat: no-repeat;
+            background-position: right 10px center;
+            min-width: 260px
+        }
+
+        select:focus,
+        input:focus {
+            border-color: var(--accent)
+        }
+
+        input[type="number"] {
+            width: 60px;
+            text-align: center
+        }
+
+        .go-btn {
+            font-family: var(--font);
+            font-size: .82em;
+            font-weight: 700;
+            padding: 9px 16px;
+            background: var(--accent);
+            color: #fff;
+            border: none;
+            border-radius: var(--radius);
+            cursor: pointer;
+            transition: all .2s
+        }
+
+        .go-btn:hover {
+            background: var(--accent2);
+            transform: translateY(-1px)
+        }
+
+        .spacer {
+            flex: 1
+        }
+
+        /* PROGRESS */
+        .progress-area {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 12px 20px
+        }
+
+        .progress-row {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            font-size: .82em;
+            font-weight: 600;
+            flex-wrap: wrap
+        }
+
+        .progress-stat {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            color: var(--muted)
+        }
+
+        .progress-stat .val {
+            color: var(--text)
+        }
+
+        .progress-bar {
+            flex: 1;
+            min-width: 120px;
+            height: 6px;
+            background: var(--border);
+            border-radius: 3px;
+            overflow: hidden
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--accent), var(--accent2));
+            border-radius: 3px;
+            transition: width .4s ease
+        }
+
+        /* QUIZ */
+        .quiz-wrap {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 8px 20px 20px
+        }
+
+        .q-card {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 24px 28px;
+            transition: all .3s
+        }
+
+        .q-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 14px;
+            flex-wrap: wrap;
+            gap: 8px
+        }
+
+        .q-num {
+            font-size: .82em;
+            font-weight: 700;
+            color: var(--accent)
+        }
+
+        .q-domain {
+            font-size: .72em;
+            font-weight: 600;
+            background: var(--accent-soft);
+            color: var(--accent);
+            padding: 3px 10px;
+            border-radius: 20px;
+            border: 1px solid rgba(124, 92, 252, .2)
+        }
+
+        .q-text {
+            font-size: 1em;
+            font-weight: 600;
+            line-height: 1.65;
+            margin-bottom: 18px
+        }
+
+        .multi-tag {
+            display: inline-block;
+            background: var(--yellow-bg);
+            color: var(--yellow);
+            font-size: .72em;
+            font-weight: 700;
+            padding: 3px 10px;
+            border-radius: 6px;
+            margin-bottom: 12px
+        }
+
+        /* OPTIONS */
+        .opts {
+            display: flex;
+            flex-direction: column;
+            gap: 6px
+        }
+
+        .opt {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 13px 16px;
+            border: 1.5px solid var(--border);
+            border-radius: var(--radius);
+            cursor: pointer;
+            transition: all .15s;
+            font-size: .9em;
+            line-height: 1.45;
+            background: transparent
+        }
+
+        .opt:hover:not(.locked) {
+            border-color: var(--accent);
+            background: var(--accent-glow)
+        }
+
+        .opt.sel {
+            border-color: var(--accent);
+            background: var(--accent-glow)
+        }
+
+        .opt.correct {
+            border-color: var(--green-border);
+            background: var(--green-bg)
+        }
+
+        .opt.wrong {
+            border-color: var(--red-border);
+            background: var(--red-bg)
+        }
+
+        .opt.locked {
+            cursor: default
+        }
+
+        .opt.locked:hover {
+            border-color: var(--border);
+            background: transparent
+        }
+
+        .opt.locked.correct {
+            border-color: var(--green-border);
+            background: var(--green-bg)
+        }
+
+        .opt.locked.wrong {
+            border-color: var(--red-border);
+            background: var(--red-bg)
+        }
+
+        .indicator {
+            width: 20px;
+            height: 20px;
+            border: 2px solid var(--border);
+            border-radius: 50%;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: .6em;
+            font-weight: 800;
+            transition: all .15s;
+            color: transparent
+        }
+
+        .indicator.cb {
+            border-radius: 4px
+        }
+
+        .opt.sel .indicator {
+            border-color: var(--accent);
+            background: var(--accent);
+            color: #fff
+        }
+
+        .opt.correct .indicator {
+            border-color: var(--green);
+            background: var(--green);
+            color: #fff
+        }
+
+        .opt.wrong .indicator {
+            border-color: var(--red);
+            background: var(--red);
+            color: #fff
+        }
+
+        /* EXPLANATION */
+        .exp {
+            margin-top: 14px;
+            padding: 14px 18px;
+            border-radius: var(--radius);
+            font-size: .88em;
+            line-height: 1.7;
+            animation: slideUp .3s ease
+        }
+
+        .exp.good {
+            background: var(--green-bg);
+            border-left: 3px solid var(--green)
+        }
+
+        .exp.bad {
+            background: var(--red-bg);
+            border-left: 3px solid var(--red)
+        }
+
+        .exp strong {
+            display: block;
+            margin-bottom: 4px;
+            font-size: .95em
+        }
+
+        /* NAV */
+        .nav-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 16px;
+            gap: 10px
+        }
+
+        .nav-btn {
+            font-family: var(--font);
+            padding: 10px 22px;
+            border: 1.5px solid var(--border);
+            border-radius: var(--radius);
+            font-size: .85em;
+            font-weight: 700;
+            cursor: pointer;
+            background: transparent;
+            color: var(--text);
+            transition: all .15s
+        }
+
+        .nav-btn:hover:not(:disabled) {
+            border-color: var(--accent);
+            color: var(--accent)
+        }
+
+        .nav-btn:disabled {
+            opacity: .3;
+            cursor: not-allowed
+        }
+
+        .check-btn {
+            font-family: var(--font);
+            padding: 10px 30px;
+            border: none;
+            border-radius: var(--radius);
+            font-size: .88em;
+            font-weight: 700;
+            cursor: pointer;
+            background: linear-gradient(135deg, var(--accent), var(--accent2));
+            color: #fff;
+            transition: all .2s;
+            box-shadow: 0 4px 14px rgba(124, 92, 252, .3)
+        }
+
+        .check-btn:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 6px 20px rgba(124, 92, 252, .4)
+        }
+
+        .check-btn:disabled {
+            opacity: .35;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none
+        }
+
+        /* BOTTOM PANELS */
+        .bottom-section {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 20px
+        }
+
+        .panel {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 20px 24px;
+            margin-bottom: 16px
+        }
+
+        .panel-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 14px;
+            cursor: pointer
+        }
+
+        .panel-header h3 {
+            font-size: .92em;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 8px
+        }
+
+        .panel-header .toggle-arrow {
+            font-size: .8em;
+            color: var(--muted);
+            transition: transform .2s
+        }
+
+        .panel-header .toggle-arrow.open {
+            transform: rotate(180deg)
+        }
+
+        .panel-body {
+            overflow: hidden;
+            transition: max-height .3s ease
+        }
+
+        .panel-body.collapsed {
+            max-height: 0 !important;
+            padding: 0
+        }
+
+        /* WEAK POINTS */
+        .weak-list {
+            display: flex;
+            flex-direction: column;
+            gap: 6px
+        }
+
+        .weak-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 14px;
+            border-radius: 8px;
+            font-size: .85em;
+            font-weight: 600;
+            gap: 8px
+        }
+
+        .weak-item.bad {
+            background: var(--red-bg);
+            color: var(--red)
+        }
+
+        .weak-item.ok {
+            background: var(--yellow-bg);
+            color: var(--yellow)
+        }
+
+        .weak-item.good {
+            background: var(--green-bg);
+            color: var(--green)
+        }
+
+        .weak-q {
+            padding: 8px 12px;
+            background: var(--red-bg);
+            border-radius: 8px;
+            font-size: .82em;
+            line-height: 1.4;
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            gap: 8px;
+            margin-bottom: 4px
+        }
+
+        .weak-q .q-preview {
+            flex: 1;
+            cursor: pointer
+        }
+
+        .weak-q .q-preview:hover {
+            text-decoration: underline
+        }
+
+        .del-btn {
+            background: none;
+            border: none;
+            color: var(--red);
+            cursor: pointer;
+            font-size: 1em;
+            padding: 2px 6px;
+            border-radius: 4px;
+            transition: background .15s;
+            flex-shrink: 0
+        }
+
+        .del-btn:hover {
+            background: var(--red-bg)
+        }
+
+        .action-row {
+            display: flex;
+            gap: 8px;
+            margin-top: 12px;
+            flex-wrap: wrap
+        }
+
+        .sm-btn {
+            font-family: var(--font);
+            font-size: .78em;
+            font-weight: 700;
+            padding: 8px 16px;
+            border-radius: var(--radius);
+            cursor: pointer;
+            border: 1.5px solid var(--border);
+            background: transparent;
+            color: var(--text);
+            transition: all .15s
+        }
+
+        .sm-btn:hover {
+            border-color: var(--accent);
+            color: var(--accent)
+        }
+
+        .sm-btn.primary {
+            background: var(--accent);
+            color: #fff;
+            border-color: var(--accent)
+        }
+
+        .sm-btn.primary:hover {
+            background: var(--accent2)
+        }
+
+        .sm-btn.danger {
+            border-color: var(--red);
+            color: var(--red)
+        }
+
+        .sm-btn.danger:hover {
+            background: var(--red-bg)
+        }
+
+        /* FOOTER */
+        .footer {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 16px 20px 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 12px
+        }
+
+        .theme-picker {
+            display: flex;
+            align-items: center;
+            gap: 6px
+        }
+
+        .theme-dot {
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            cursor: pointer;
+            border: 2px solid transparent;
+            transition: all .15s
+        }
+
+        .theme-dot:hover,
+        .theme-dot.active {
+            border-color: var(--text);
+            transform: scale(1.15)
+        }
+
+        .theme-dot[data-t="dark"] {
+            background: linear-gradient(135deg, #1a1d27, #0f1117)
+        }
+
+        .theme-dot[data-t="light"] {
+            background: linear-gradient(135deg, #fff, #f0f2f8)
+        }
+
+        .theme-dot[data-t="ocean"] {
+            background: linear-gradient(135deg, #112240, #0a192f)
+        }
+
+        .theme-dot[data-t="rose"] {
+            background: linear-gradient(135deg, #261832, #1a1020)
+        }
+
+        .layout-toggle {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: .72em;
+            font-weight: 600;
+            color: var(--muted)
+        }
+
+        .layout-toggle button {
+            font-family: var(--font);
+            font-size: 1em;
+            padding: 4px 10px;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            color: var(--muted);
+            cursor: pointer;
+            transition: all .15s
+        }
+
+        .layout-toggle button.active {
+            color: var(--accent);
+            border-color: var(--accent)
+        }
+
+        .footer-credit {
+            font-size: .68em;
+            color: var(--muted);
+            letter-spacing: .02em
+        }
+
+        /* LAYOUT COMPACT */
+        [data-layout="compact"] .q-card {
+            padding: 18px 20px
+        }
+
+        [data-layout="compact"] .q-text {
+            font-size: .92em
+        }
+
+        [data-layout="compact"] .opt {
+            padding: 10px 12px;
+            font-size: .84em
+        }
+
+        /* ANIMATIONS */
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(8px)
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0)
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0
+            }
+
+            to {
+                opacity: 1
+            }
+        }
+
+        .fade-in {
+            animation: fadeIn .25s ease
+        }
+
+        /* MODAL */
+        .modal-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, .6);
+            backdrop-filter: blur(4px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+            animation: fadeIn .2s
+        }
+
+        .modal-box {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 24px 28px;
+            max-width: 560px;
+            width: 92%;
+            max-height: 80vh;
+            overflow-y: auto;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, .4)
+        }
+
+        .modal-box h2 {
+            font-size: 1.05em;
+            font-weight: 800;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--accent)
+        }
+
+        .hidden {
+            display: none !important
+        }
+
+        /* MOBILE */
+        @media(max-width:640px) {
+            .header-inner {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 8px
+            }
+
+            .controls-row {
+                flex-direction: column;
+                gap: 8px
+            }
+
+            select {
+                min-width: 100%;
+                width: 100%
+            }
+
+            .field {
+                width: 100%
+            }
+
+            .spacer {
+                display: none
+            }
+
+            .logo h1 {
+                font-size: 1em
+            }
+
+            .q-card {
+                padding: 18px 16px
+            }
+
+            .q-text {
+                font-size: .92em
+            }
+
+            .opt {
+                padding: 11px 12px;
+                font-size: .84em
+            }
+
+            .nav-row {
+                flex-wrap: wrap;
+                justify-content: center
+            }
+
+            .check-btn {
+                order: -1;
+                width: 100%
+            }
+
+            .footer {
+                flex-direction: column;
+                align-items: flex-start
+            }
+
+            .bottom-section {
+                padding: 12px
+            }
+
+            .panel {
+                padding: 14px 16px
+            }
+        }
+    </style>
+</head>
+
+<body data-theme="dark" data-layout="comfortable">
+
+    <div class="header">
+        <div class="header-inner">
+            <div class="logo">
+                <div class="logo-icon">DF</div>
+                <div>
+                    <h1>CIS-DF Master Quiz</h1>
+                </div>
+                <span class="total-badge" id="total-badge">389 Q</span>
+            </div>
+            <div class="header-actions">
+                <button class="icon-btn" onclick="showWeakModal()" title="View Weak Points">📊</button>
+                <button class="icon-btn" onclick="retakeCategory()" title="Retake Category">🔄</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="controls">
+        <div class="controls-row">
+            <div class="field" style="flex:1;min-width:200px">
+                <label>Category</label>
+                <select id="cat-sel" onchange="loadCategory()" style="width:100%"></select>
+            </div>
+            <div class="field">
+                <label>Go to #</label>
+                <div style="display:flex;gap:6px">
+                    <input type="number" id="goto-in" min="1" value="1">
+                    <button class="go-btn" onclick="goTo()">Go</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="progress-area">
+        <div class="progress-row">
+            <div class="progress-stat">📍 <span class="val" id="pos-display">1 / 75</span></div>
+            <div class="progress-stat">🎯 Score: <span class="val" id="score-display">0 / 0 (0%)</span></div>
+            <div class="progress-stat">⚠️ Missed: <span class="val" id="weak-display">0</span></div>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill" style="width:0%"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="quiz-wrap">
+        <div class="q-card" id="q-card">
+            <div class="q-header">
+                <span class="q-num" id="q-num">Q1</span>
+                <span class="q-domain" id="q-domain">Configuration</span>
+            </div>
+            <div class="q-text" id="q-text">Loading...</div>
+            <div class="multi-tag hidden" id="multi-tag">Select multiple</div>
+            <div class="opts" id="opts"></div>
+            <div id="exp-area"></div>
+        </div>
+        <div class="nav-row">
+            <button class="nav-btn" id="prev-btn" onclick="prev()">← Prev</button>
+            <button class="check-btn" id="check-btn" onclick="checkAnswer()">Check Answer</button>
+            <button class="nav-btn" id="next-btn" onclick="next()">Next →</button>
+        </div>
+    </div>
+
+    <!-- BOTTOM: Weak Points Panel -->
+    <div class="bottom-section">
+        <div class="panel" id="weak-panel">
+            <div class="panel-header" onclick="togglePanel('weak')">
+                <h3>📊 Weak Points & Missed Questions <span id="missed-count-badge"
+                        style="font-size:.75em;color:var(--red)"></span></h3>
+                <span class="toggle-arrow" id="weak-arrow">▼</span>
+            </div>
+            <div class="panel-body" id="weak-body">
+                <div id="domain-stats"></div>
+                <div id="missed-list" style="margin-top:12px"></div>
+                <div class="action-row" id="weak-actions" style="margin-top:12px">
+                    <button class="sm-btn primary" onclick="retakeMissed()">🔄 Retake Missed Questions</button>
+                    <button class="sm-btn danger" onclick="clearAllMissed()">🗑 Clear All Missed</button>
+                    <button class="sm-btn" onclick="retakeCategory()">↩ Retake Entire Category</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <div class="theme-picker">
+            <span style="font-size:.72em;font-weight:600;color:var(--muted);margin-right:4px">Theme:</span>
+            <div class="theme-dot active" data-t="dark" onclick="setTheme('dark')" title="Dark"></div>
+            <div class="theme-dot" data-t="light" onclick="setTheme('light')" title="Light"></div>
+            <div class="theme-dot" data-t="ocean" onclick="setTheme('ocean')" title="Ocean"></div>
+            <div class="theme-dot" data-t="rose" onclick="setTheme('rose')" title="Rose"></div>
+        </div>
+        <div class="layout-toggle">
+            Layout:
+            <button class="active" id="lt-comfy" onclick="setLayout('comfortable')">Comfortable</button>
+            <button id="lt-compact" onclick="setLayout('compact')">Compact</button>
+        </div>
+        <div class="footer-credit">CIS-DF Quiz · 389 Questions · Built with 💜</div>
+    </div>
+
+    <!-- MODAL -->
+    <div class="modal-bg hidden" id="modal-bg" onclick="closeModal(event)">
+        <div class="modal-box" id="modal-box"></div>
+    </div>
+
+    <script src="quiz-data.js"></script>
+    <script>
+        // ===== STATE =====
+        let currentCat = '';
+        let questions = [];
+        let idx = 0;
+        let selections = {};
+        let checked = {};
+        let results = {};
+        let missCount = {};
+        let totalCorrect = 0;
+        let totalAnswered = 0;
+        let missedQs = []; // for retake-missed mode
+        let inMissedMode = false;
+        let allQuestions = []; // for "All Questions" mode
+
+        // ===== INIT =====
+        function init() {
+            // Load theme/layout from localStorage
+            const savedTheme = localStorage.getItem('cisdf_theme') || 'dark';
+            const savedLayout = localStorage.getItem('cisdf_layout') || 'comfortable';
+            setTheme(savedTheme);
+            setLayout(savedLayout);
+
+            const sel = document.getElementById('cat-sel');
+            sel.innerHTML = '';
+
+            // Build "All Questions" merged category
+            allQuestions = [];
+            let totalQ = 0;
+            for (const key in quizCategories) {
+                totalQ += quizCategories[key].questions.length;
+                allQuestions = allQuestions.concat(quizCategories[key].questions);
+            }
+
+            // Add "All Questions" option
+            const allOpt = document.createElement('option');
+            allOpt.value = '__all__';
+            allOpt.textContent = `📚 All Questions (${totalQ})`;
+            sel.appendChild(allOpt);
+
+            // Add each category
+            for (const key in quizCategories) {
+                const opt = document.createElement('option');
+                opt.value = key;
+                opt.textContent = quizCategories[key].name;
+                sel.appendChild(opt);
+            }
+
+            // Update total badge
+            document.getElementById('total-badge').textContent = totalQ + ' Q';
+            document.querySelector('.footer-credit').textContent = `CIS-DF Quiz · ${totalQ} Questions · Built with 💜`;
+
+            currentCat = sel.value;
+            loadCategory();
+        }
+
+        function loadCategory() {
+            const sel = document.getElementById('cat-sel');
+            currentCat = sel.value;
+            inMissedMode = false;
+
+            if (currentCat === '__all__') {
+                questions = allQuestions;
+            } else {
+                questions = quizCategories[currentCat].questions;
+            }
+
+            idx = 0;
+            selections = {};
+            checked = {};
+            results = {};
+            totalCorrect = 0;
+            totalAnswered = 0;
+
+            const stored = localStorage.getItem('cisdf_misses');
+            missCount = stored ? JSON.parse(stored) : {};
+
+            document.getElementById('total-badge').textContent = questions.length + ' Q';
+            updateProgress();
+            render();
+            updateWeakPanel();
+        }
+
+        function saveMisses() {
+            localStorage.setItem('cisdf_misses', JSON.stringify(missCount));
+        }
+
+        // ===== RENDER =====
+        function render() {
+            const q = questions[idx];
+            const card = document.getElementById('q-card');
+            card.classList.remove('fade-in');
+            void card.offsetWidth; // trigger reflow
+            card.classList.add('fade-in');
+
+            document.getElementById('q-num').textContent = `Q${idx + 1}`;
+            document.getElementById('q-domain').textContent = q.domain;
+            document.getElementById('q-text').textContent = q.question;
+
+            const tag = document.getElementById('multi-tag');
+            if (q.type === 'multiple') {
+                tag.classList.remove('hidden');
+                tag.textContent = `Select ${q.correct.length} answers`;
+            } else {
+                tag.classList.add('hidden');
+            }
+
+            const list = document.getElementById('opts');
+            list.innerHTML = '';
+            const isChecked = checked[idx];
+            const sel = selections[idx] || [];
+
+            q.options.forEach((opt, i) => {
+                const div = document.createElement('div');
+                div.className = 'opt';
+                if (isChecked) div.classList.add('locked');
+
+                const ind = document.createElement('div');
+                ind.className = 'indicator' + (q.type === 'multiple' ? ' cb' : '');
+
+                if (sel.includes(i)) {
+                    div.classList.add('sel');
+                    ind.textContent = '✓';
+                }
+                if (isChecked) {
+                    if (q.correct.includes(i)) { div.classList.add('correct'); ind.textContent = '✓'; }
+                    if (sel.includes(i) && !q.correct.includes(i)) { div.classList.add('wrong'); ind.textContent = '✗'; }
+                    if (!sel.includes(i) && q.correct.includes(i)) { div.classList.add('correct'); ind.textContent = '✓'; }
+                }
+
+                const span = document.createElement('span');
+                span.textContent = opt;
+                div.appendChild(ind);
+                div.appendChild(span);
+                if (!isChecked) div.onclick = () => toggleOpt(i);
+                list.appendChild(div);
+            });
+
+            // Explanation
+            const expArea = document.getElementById('exp-area');
+            if (isChecked) {
+                const ok = results[idx] === 'correct';
+                const correctOpts = q.correct.map(c => q.options[c]).join(', ');
+                expArea.innerHTML = `<div class="exp ${ok ? 'good' : 'bad'}">
+      <strong>${ok ? '✅ Correct!' : '❌ Incorrect'}</strong>
+      ${q.explanation}
+      ${!ok ? `<br><br><em style="opacity:.8">Correct answer${q.correct.length > 1 ? 's' : ''}: ${correctOpts}</em>` : ''}
+    </div>`;
+            } else {
+                expArea.innerHTML = '';
+            }
+
+            // Buttons
+            document.getElementById('prev-btn').disabled = idx === 0;
+            document.getElementById('next-btn').disabled = idx === questions.length - 1;
+            document.getElementById('check-btn').disabled = isChecked || sel.length === 0;
+            document.getElementById('check-btn').textContent = isChecked ? 'Answered ✓' : 'Check Answer';
+            document.getElementById('goto-in').value = idx + 1;
+            updateProgress();
+        }
+
+        function toggleOpt(i) {
+            if (checked[idx]) return;
+            const q = questions[idx];
+            if (!selections[idx]) selections[idx] = [];
+            if (q.type === 'single') {
+                selections[idx] = [i];
+            } else {
+                const pos = selections[idx].indexOf(i);
+                if (pos >= 0) selections[idx].splice(pos, 1);
+                else selections[idx].push(i);
+            }
+            render();
+        }
+
+        function checkAnswer() {
+            if (checked[idx]) return;
+            const q = questions[idx];
+            const sel = selections[idx] || [];
+            if (sel.length === 0) return;
+
+            checked[idx] = true;
+            totalAnswered++;
+
+            const correct = q.correct.slice().sort().join(',');
+            const selected = sel.slice().sort().join(',');
+
+            if (correct === selected) {
+                results[idx] = 'correct';
+                totalCorrect++;
+            } else {
+                results[idx] = 'wrong';
+                missCount[q.id] = (missCount[q.id] || 0) + 1;
+                saveMisses();
+            }
+            updateProgress();
+            render();
+            updateWeakPanel();
+        }
+
+        function updateProgress() {
+            const pct = totalAnswered > 0 ? Math.round(totalCorrect / totalAnswered * 100) : 0;
+            const answeredPct = questions.length > 0 ? Math.round(totalAnswered / questions.length * 100) : 0;
+            document.getElementById('pos-display').textContent = `${idx + 1} / ${questions.length}`;
+            document.getElementById('score-display').textContent = `${totalCorrect} / ${totalAnswered} (${pct}%)`;
+            document.getElementById('progress-fill').style.width = answeredPct + '%';
+
+            let weak = 0;
+            questions.forEach((_, i) => { if (results[i] === 'wrong') weak++; });
+            document.getElementById('weak-display').textContent = weak;
+        }
+
+        // ===== NAV =====
+        function prev() { if (idx > 0) { idx--; render(); } }
+        function next() { if (idx < questions.length - 1) { idx++; render(); } }
+        function goTo() {
+            const v = parseInt(document.getElementById('goto-in').value);
+            if (v >= 1 && v <= questions.length) { idx = v - 1; render(); }
+        }
+
+        // ===== RETAKE =====
+        function retakeCategory() {
+            if (!confirm('Reset all progress for this category?')) return;
+            questions.forEach(q => { if (missCount[q.id]) delete missCount[q.id]; });
+            saveMisses();
+            idx = 0; selections = {}; checked = {}; results = {};
+            totalCorrect = 0; totalAnswered = 0;
+            inMissedMode = false;
+            updateProgress(); render(); updateWeakPanel();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // ===== RETAKE MISSED =====
+        function retakeMissed() {
+            const missed = [];
+            questions.forEach((q, i) => { if (results[i] === 'wrong') missed.push(q); });
+            if (missed.length === 0) { alert('No missed questions to retake!'); return; }
+            if (!confirm(`Retake ${missed.length} missed question${missed.length > 1 ? 's' : ''}?`)) return;
+
+            inMissedMode = true;
+            questions = missed;
+            idx = 0; selections = {}; checked = {}; results = {};
+            totalCorrect = 0; totalAnswered = 0;
+            document.getElementById('total-badge').textContent = missed.length + ' Q (Missed)';
+            updateProgress(); render(); updateWeakPanel();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function clearAllMissed() {
+            if (!confirm('Clear all missed questions from this category?')) return;
+            questions.forEach(q => { if (missCount[q.id]) delete missCount[q.id]; });
+            saveMisses();
+            // Reset wrong results too
+            Object.keys(results).forEach(k => { if (results[k] === 'wrong') delete results[k]; });
+            let weak = 0;
+            questions.forEach((_, i) => { if (results[i] === 'wrong') weak++; });
+            document.getElementById('weak-display').textContent = weak;
+            updateWeakPanel();
+        }
+
+        function removeMissedQ(qid) {
+            delete missCount[qid];
+            saveMisses();
+            updateWeakPanel();
+        }
+
+        // ===== WEAK PANEL =====
+        function updateWeakPanel() {
+            // Domain stats
+            const ds = {};
+            questions.forEach((q, i) => {
+                if (!ds[q.domain]) ds[q.domain] = { t: 0, c: 0, w: 0 };
+                if (checked[i]) {
+                    ds[q.domain].t++;
+                    if (results[i] === 'correct') ds[q.domain].c++;
+                    else ds[q.domain].w++;
+                }
+            });
+
+            let html = '';
+            if (Object.keys(ds).length > 0) {
+                html += '<div class="weak-list">';
+                for (const [domain, s] of Object.entries(ds)) {
+                    const pct = s.t > 0 ? Math.round(s.c / s.t * 100) : 0;
+                    let cls = 'good';
+                    if (pct < 50) cls = 'bad'; else if (pct < 70) cls = 'ok';
+                    html += `<div class="weak-item ${cls}"><span>${domain}</span><span>${s.c}/${s.t} (${pct}%)</span></div>`;
+                }
+                html += '</div>';
+            } else {
+                html += '<p style="color:var(--muted);font-size:.82em">Answer questions to see domain performance here.</p>';
+            }
+            document.getElementById('domain-stats').innerHTML = html;
+
+            // Missed questions list
+            const wrongOnes = [];
+            questions.forEach((q, i) => { if (results[i] === 'wrong') wrongOnes.push({ idx: i, q }); });
+
+            let mhtml = '';
+            if (wrongOnes.length > 0) {
+                mhtml += `<div style="font-size:.82em;font-weight:700;margin-bottom:8px;color:var(--red)">❌ ${wrongOnes.length} Missed Question${wrongOnes.length > 1 ? 's' : ''}</div>`;
+                wrongOnes.forEach(({ idx: wi, q }) => {
+                    const times = missCount[q.id] || 1;
+                    mhtml += `<div class="weak-q">
+        <span class="q-preview" onclick="jumpTo(${wi})">#${wi + 1}: ${q.question.substring(0, 100)}${q.question.length > 100 ? '...' : ''}</span>
+        <span style="font-size:.72em;white-space:nowrap">${times}x</span>
+        <button class="del-btn" onclick="removeMissedQ('${q.id}')" title="Remove">✕</button>
+      </div>`;
+                });
+            }
+            document.getElementById('missed-list').innerHTML = mhtml;
+            document.getElementById('missed-count-badge').textContent = wrongOnes.length > 0 ? `(${wrongOnes.length})` : '';
+
+            // Show/hide action buttons
+            document.getElementById('weak-actions').style.display = (wrongOnes.length > 0 || Object.keys(ds).length > 0) ? 'flex' : 'none';
+        }
+
+        function togglePanel(id) {
+            const body = document.getElementById(id + '-body');
+            const arrow = document.getElementById(id + '-arrow');
+            body.classList.toggle('collapsed');
+            arrow.classList.toggle('open');
+        }
+
+        function jumpTo(i) {
+            document.getElementById('modal-bg').classList.add('hidden');
+            idx = i;
+            render();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // ===== WEAK MODAL =====
+        function showWeakModal() {
+            const ds = {};
+            questions.forEach((q, i) => {
+                if (!ds[q.domain]) ds[q.domain] = { t: 0, c: 0, w: 0 };
+                if (checked[i]) {
+                    ds[q.domain].t++;
+                    if (results[i] === 'correct') ds[q.domain].c++;
+                    else ds[q.domain].w++;
+                }
+            });
+
+            let html = '<h2>📊 Performance Analysis</h2>';
+
+            // Overall
+            const pctAll = totalAnswered > 0 ? Math.round(totalCorrect / totalAnswered * 100) : 0;
+            html += `<div style="margin-bottom:16px;padding:12px 16px;border-radius:10px;background:var(--accent-glow);border:1px solid rgba(124,92,252,.2)">
+    <div style="font-size:.85em;font-weight:700">Overall: ${totalCorrect}/${totalAnswered} (${pctAll}%) · ${questions.length - totalAnswered} remaining</div>
+  </div>`;
+
+            if (Object.keys(ds).length > 0) {
+                html += '<div class="weak-list" style="margin-bottom:16px">';
+                for (const [domain, s] of Object.entries(ds)) {
+                    const pct = s.t > 0 ? Math.round(s.c / s.t * 100) : 0;
+                    let cls = 'good';
+                    if (pct < 50) cls = 'bad'; else if (pct < 70) cls = 'ok';
+                    html += `<div class="weak-item ${cls}"><span>${domain}</span><span>${s.c}/${s.t} (${pct}%)</span></div>`;
+                }
+                html += '</div>';
+            } else {
+                html += '<p style="color:var(--muted);font-size:.85em;margin-bottom:16px">Answer some questions first.</p>';
+            }
+
+            // Frequently missed
+            const freq = Object.entries(missCount).filter(([_, c]) => c >= 3);
+            if (freq.length > 0) {
+                html += '<div style="font-size:.85em;font-weight:700;margin-bottom:8px;color:var(--yellow)">⚠️ Frequently Missed (3+ times)</div>';
+                freq.forEach(([qid, count]) => {
+                    let qText = '';
+                    for (const cat in quizCategories) {
+                        const found = quizCategories[cat].questions.find(q => q.id == qid);
+                        if (found) { qText = found.question; break; }
+                    }
+                    if (!qText && allQuestions) {
+                        const found = allQuestions.find(q => q.id == qid);
+                        if (found) qText = found.question;
+                    }
+                    html += `<div style="padding:6px 10px;background:var(--yellow-bg);border-radius:6px;margin-bottom:3px;font-size:.8em">${count}x: ${qText.substring(0, 90)}...</div>`;
+                });
+            }
+
+            html += '<button class="sm-btn primary" style="margin-top:16px;width:100%" onclick="document.getElementById(\'modal-bg\').classList.add(\'hidden\')">Close</button>';
+
+            document.getElementById('modal-box').innerHTML = html;
+            document.getElementById('modal-bg').classList.remove('hidden');
+        }
+
+        function closeModal(e) {
+            if (e.target === document.getElementById('modal-bg')) {
+                document.getElementById('modal-bg').classList.add('hidden');
+            }
+        }
+
+        // ===== THEME & LAYOUT =====
+        function setTheme(t) {
+            document.body.setAttribute('data-theme', t);
+            localStorage.setItem('cisdf_theme', t);
+            document.querySelectorAll('.theme-dot').forEach(d => d.classList.toggle('active', d.dataset.t === t));
+        }
+
+        function setLayout(l) {
+            document.body.setAttribute('data-layout', l);
+            localStorage.setItem('cisdf_layout', l);
+            document.getElementById('lt-comfy').classList.toggle('active', l === 'comfortable');
+            document.getElementById('lt-compact').classList.toggle('active', l === 'compact');
+        }
+
+        // ===== KEYBOARD =====
+        document.getElementById('goto-in').addEventListener('keydown', e => { if (e.key === 'Enter') goTo(); });
+        document.addEventListener('keydown', e => {
+            if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
+            if (e.key === 'ArrowLeft') prev();
+            else if (e.key === 'ArrowRight') next();
+            else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); checkAnswer(); }
+        });
+
+        init();
+    </script>
+</body>
+
+</html>

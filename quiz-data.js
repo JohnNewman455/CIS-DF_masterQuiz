@@ -4,7 +4,7 @@ const quizCategories = {
     questions: [
       {
         id: "lc_1",
-        domain: "Configuration",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "What is the primary purpose of the CI Class Manager in ServiceNow?",
         options: [
@@ -18,7 +18,7 @@ const quizCategories = {
       },
       {
         id: "lc_2",
-        domain: "Configuration",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "Which component provides a centralized framework for identifying and reconciling data from different data sources in the CMDB?",
         options: [
@@ -32,7 +32,7 @@ const quizCategories = {
       },
       {
         id: "lc_3",
-        domain: "Configuration",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "What does CMDB 360 provide?",
         options: [
@@ -46,7 +46,7 @@ const quizCategories = {
       },
       {
         id: "lc_4",
-        domain: "Configuration",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "In IRE, what is the purpose of identification rules?",
         options: [
@@ -60,7 +60,7 @@ const quizCategories = {
       },
       {
         id: "lc_5",
-        domain: "Configuration",
+        domain: "Govern – Health",
         type: "single",
         question: "What happens when a new table is created in the CMDB regarding IRE rules?",
         options: [
@@ -74,7 +74,7 @@ const quizCategories = {
       },
       {
         id: "lc_6",
-        domain: "Configuration",
+        domain: "Govern – Health",
         type: "single",
         question: "What is the purpose of reconciliation rules in IRE?",
         options: [
@@ -88,7 +88,7 @@ const quizCategories = {
       },
       {
         id: "lc_7",
-        domain: "Configuration",
+        domain: "Govern – Health",
         type: "single",
         question: "When is reconciliation applied in the IRE process?",
         options: [
@@ -102,7 +102,7 @@ const quizCategories = {
       },
       {
         id: "lc_8",
-        domain: "Configuration",
+        domain: "Govern – Health",
         type: "single",
         question: "What is a reclassification task in IRE?",
         options: [
@@ -116,7 +116,7 @@ const quizCategories = {
       },
       {
         id: "lc_9",
-        domain: "Configuration",
+        domain: "Govern – Health",
         type: "single",
         question: "Which IRE API creates or updates a CI based on identification and reconciliation rules?",
         options: [
@@ -130,7 +130,7 @@ const quizCategories = {
       },
       {
         id: "lc_10",
-        domain: "Configuration",
+        domain: "Govern – Health",
         type: "single",
         question: "What is a 'partial item' in IRE enhanced features?",
         options: [
@@ -144,7 +144,7 @@ const quizCategories = {
       },
       {
         id: "lc_11",
-        domain: "Configuration",
+        domain: "Ingest – Other Tools",
         type: "multiple",
         question: "Which of the following are valid IRE APIs? (Choose TWO)",
         options: [
@@ -158,7 +158,7 @@ const quizCategories = {
       },
       {
         id: "lc_12",
-        domain: "Ingest",
+        domain: "Ingest – Other Tools",
         type: "single",
         question: "Which of the following is NOT a common Service Graph Connector?",
         options: [
@@ -172,7 +172,7 @@ const quizCategories = {
       },
       {
         id: "lc_13",
-        domain: "Ingest",
+        domain: "Insight – Reporting",
         type: "single",
         question: "What is the primary purpose of Service Graph Connectors?",
         options: [
@@ -186,7 +186,7 @@ const quizCategories = {
       },
       {
         id: "lc_14",
-        domain: "Ingest",
+        domain: "Ingest – Other Tools",
         type: "single",
         question: "What technology is used for ETL operations in ServiceNow?",
         options: [
@@ -200,7 +200,7 @@ const quizCategories = {
       },
       {
         id: "lc_15",
-        domain: "Ingest",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "Which attributes sync automatically between Asset and CI records?",
         options: [
@@ -214,7 +214,7 @@ const quizCategories = {
       },
       {
         id: "lc_16",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "What is a key benefit of Discovery over manual CI creation?",
         options: [
@@ -228,7 +228,7 @@ const quizCategories = {
       },
       {
         id: "lc_17",
-        domain: "Ingest",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "What is 'technical debt' in CMDB data ingestion?",
         options: [
@@ -242,7 +242,7 @@ const quizCategories = {
       },
       {
         id: "lc_18",
-        domain: "Ingest",
+        domain: "Govern – Health",
         type: "single",
         question: "How do Import Sets interact with IRE?",
         options: [
@@ -256,7 +256,7 @@ const quizCategories = {
       },
       {
         id: "lc_19",
-        domain: "Ingest",
+        domain: "Ingest – Other Tools",
         type: "single",
         question: "Which API is used exclusively with Import Sets for IRE processing?",
         options: [
@@ -270,7 +270,7 @@ const quizCategories = {
       },
       {
         id: "lc_20",
-        domain: "Ingest",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "What is the relationship between Discovery and Service Graph Connectors?",
         options: [
@@ -284,7 +284,7 @@ const quizCategories = {
       },
       {
         id: "lc_21",
-        domain: "Ingest",
+        domain: "CMDB Architecture",
         type: "single",
         question: "What does source_recency_timestamp in an IRE payload represent?",
         options: [
@@ -298,7 +298,7 @@ const quizCategories = {
       },
       {
         id: "lc_22",
-        domain: "Ingest",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "Which data sources can leverage IRE APIs?",
         options: [
@@ -312,7 +312,7 @@ const quizCategories = {
       },
       {
         id: "lc_23",
-        domain: "Ingest",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "What happens to last_discovered when a payload does not include it?",
         options: [
@@ -326,7 +326,7 @@ const quizCategories = {
       },
       {
         id: "lc_24",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "What is the Identification Simulator used for?",
         options: [
@@ -340,7 +340,7 @@ const quizCategories = {
       },
       {
         id: "lc_25",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "multiple",
         question: "Which of the following are valid methods for populating the CMDB? (Choose THREE)",
         options: [
@@ -354,7 +354,7 @@ const quizCategories = {
       },
       {
         id: "lc_26",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "How many key metrics make up the CMDB Health Score?",
         options: [
@@ -368,7 +368,7 @@ const quizCategories = {
       },
       {
         id: "lc_27",
-        domain: "Govern",
+        domain: "Insight – Reporting",
         type: "single",
         question: "Which is NOT one of the three CMDB Health KPIs?",
         options: [
@@ -382,7 +382,7 @@ const quizCategories = {
       },
       {
         id: "lc_28",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "What does the 'Staleness' metric measure?",
         options: [
@@ -396,7 +396,7 @@ const quizCategories = {
       },
       {
         id: "lc_29",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "What is the default Effective Duration for the base system staleness rule?",
         options: [
@@ -410,7 +410,7 @@ const quizCategories = {
       },
       {
         id: "lc_30",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "What does the 'Completeness' KPI measure?",
         options: [
@@ -424,7 +424,7 @@ const quizCategories = {
       },
       {
         id: "lc_31",
-        domain: "Govern",
+        domain: "Insight – Reporting",
         type: "single",
         question: "The 'Correctness' KPI includes which sub-metrics?",
         options: [
@@ -438,7 +438,7 @@ const quizCategories = {
       },
       {
         id: "lc_32",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "What defines an 'orphan' CI in CMDB Health?",
         options: [
@@ -452,7 +452,7 @@ const quizCategories = {
       },
       {
         id: "lc_33",
-        domain: "Govern",
+        domain: "Govern – Health",
         type: "single",
         question: "What is a CMDB remediation rule?",
         options: [
@@ -466,7 +466,7 @@ const quizCategories = {
       },
       {
         id: "lc_34",
-        domain: "Govern",
+        domain: "Insight – Reporting",
         type: "single",
         question: "Which CMDB Health Dashboard views are available?",
         options: [
@@ -480,7 +480,7 @@ const quizCategories = {
       },
       {
         id: "lc_35",
-        domain: "Govern",
+        domain: "Govern – Dashboards",
         type: "single",
         question: "What must be enabled to start gathering CMDB Health data?",
         options: [
@@ -494,7 +494,7 @@ const quizCategories = {
       },
       {
         id: "lc_36",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "What is the 'Compliance' KPI based on?",
         options: [
@@ -508,7 +508,7 @@ const quizCategories = {
       },
       {
         id: "lc_37",
-        domain: "Govern",
+        domain: "Govern – Health",
         type: "single",
         question: "How does the Duplicate metric count duplicates in a set?",
         options: [
@@ -522,7 +522,7 @@ const quizCategories = {
       },
       {
         id: "lc_38",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "What is a 'duplicate relationship'?",
         options: [
@@ -536,7 +536,7 @@ const quizCategories = {
       },
       {
         id: "lc_39",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "What is an 'orphan relationship'?",
         options: [
@@ -550,7 +550,7 @@ const quizCategories = {
       },
       {
         id: "lc_40",
-        domain: "Govern",
+        domain: "Govern – Health",
         type: "single",
         question: "What are Principal Classes in CMDB?",
         options: [
@@ -564,7 +564,7 @@ const quizCategories = {
       },
       {
         id: "lc_41",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "Which CI lifecycle attributes track operational and install status?",
         options: [
@@ -578,7 +578,7 @@ const quizCategories = {
       },
       {
         id: "lc_42",
-        domain: "Govern",
+        domain: "Insight – Reporting",
         type: "single",
         question: "Where can you access CMDB Health dashboards?",
         options: [
@@ -592,7 +592,7 @@ const quizCategories = {
       },
       {
         id: "lc_43",
-        domain: "Govern",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "What does the Deduplication Wizard help with?",
         options: [
@@ -606,7 +606,7 @@ const quizCategories = {
       },
       {
         id: "lc_44",
-        domain: "Govern",
+        domain: "Insight – Reporting",
         type: "single",
         question: "Is CMDB Health domain-separation aware?",
         options: [
@@ -620,7 +620,7 @@ const quizCategories = {
       },
       {
         id: "lc_45",
-        domain: "Govern",
+        domain: "Govern – Health",
         type: "single",
         question: "What does the 'Required' sub-metric under Completeness measure?",
         options: [
@@ -634,7 +634,7 @@ const quizCategories = {
       },
       {
         id: "lc_46",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "What does the 'Recommended' sub-metric measure?",
         options: [
@@ -648,7 +648,7 @@ const quizCategories = {
       },
       {
         id: "lc_47",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "How does CMDB Health detect stale relationships?",
         options: [
@@ -662,7 +662,7 @@ const quizCategories = {
       },
       {
         id: "lc_48",
-        domain: "Govern",
+        domain: "Insight – Reporting",
         type: "single",
         question: "What can the 'Add Identifier Fields In Recommended Rules' scheduled job do?",
         options: [
@@ -676,7 +676,7 @@ const quizCategories = {
       },
       {
         id: "lc_49",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "For the Compliance KPI audit test, what must a CI do to pass?",
         options: [
@@ -690,7 +690,7 @@ const quizCategories = {
       },
       {
         id: "lc_50",
-        domain: "Govern",
+        domain: "CI Classes & Tables",
         type: "single",
         question: "What does CMDB Health NOT support?",
         options: [
@@ -704,7 +704,7 @@ const quizCategories = {
       },
       {
         id: "lc_51",
-        domain: "Govern",
+        domain: "Insight – Reporting",
         type: "multiple",
         question: "Which are valid CMDB Health KPIs? (Choose THREE)",
         options: [
@@ -718,7 +718,7 @@ const quizCategories = {
       },
       {
         id: "lc_52",
-        domain: "Insight",
+        domain: "Insight – Reporting",
         type: "single",
         question: "What does NLQ stand for in ServiceNow CMDB?",
         options: [
@@ -732,7 +732,7 @@ const quizCategories = {
       },
       {
         id: "lc_53",
-        domain: "Insight",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "What is the CMDB Query Builder used for?",
         options: [
@@ -746,7 +746,7 @@ const quizCategories = {
       },
       {
         id: "lc_54",
-        domain: "Insight",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "What is the Unified Map?",
         options: [
@@ -760,7 +760,7 @@ const quizCategories = {
       },
       {
         id: "lc_55",
-        domain: "Insight",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "What are Dependency Views used for?",
         options: [
@@ -774,7 +774,7 @@ const quizCategories = {
       },
       {
         id: "lc_56",
-        domain: "Insight",
+        domain: "Insight – Reporting",
         type: "single",
         question: "What is the structure of a Data Foundations Dashboard Playbook?",
         options: [
@@ -788,7 +788,7 @@ const quizCategories = {
       },
       {
         id: "lc_57",
-        domain: "Insight",
+        domain: "Insight – Reporting",
         type: "single",
         question: "What type of reports does CMDB 360 provide?",
         options: [
@@ -802,7 +802,7 @@ const quizCategories = {
       },
       {
         id: "lc_58",
-        domain: "Insight",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "Where is the Relationship Health Dashboard accessed?",
         options: [
@@ -816,7 +816,7 @@ const quizCategories = {
       },
       {
         id: "lc_59",
-        domain: "Insight",
+        domain: "Insight – Reporting",
         type: "single",
         question: "What does the CI Health tile on a CI form show?",
         options: [
@@ -830,7 +830,7 @@ const quizCategories = {
       },
       {
         id: "lc_60",
-        domain: "Insight",
+        domain: "Insight – Reporting",
         type: "single",
         question: "How can you view an individual CI's health report?",
         options: [
@@ -844,7 +844,7 @@ const quizCategories = {
       },
       {
         id: "lc_61",
-        domain: "Insight",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "What charts does the Relationship Health Dashboard show?",
         options: [
@@ -858,7 +858,7 @@ const quizCategories = {
       },
       {
         id: "lc_62",
-        domain: "Insight",
+        domain: "Ingest – Other Tools",
         type: "single",
         question: "What is the CMDB Success Advisor?",
         options: [
@@ -872,7 +872,7 @@ const quizCategories = {
       },
       {
         id: "lc_63",
-        domain: "Insight",
+        domain: "Insight – Reporting",
         type: "single",
         question: "What can you do from the Health Dashboard Class View?",
         options: [
@@ -886,7 +886,7 @@ const quizCategories = {
       },
       {
         id: "lc_64",
-        domain: "Insight",
+        domain: "Insight – Reporting",
         type: "single",
         question: "What does drilling down on a KPI tile allow you to do?",
         options: [
@@ -900,7 +900,7 @@ const quizCategories = {
       },
       {
         id: "lc_65",
-        domain: "Insight",
+        domain: "Insight – Reporting",
         type: "single",
         question: "What does Service View on the Health Dashboard show?",
         options: [
@@ -914,7 +914,7 @@ const quizCategories = {
       },
       {
         id: "lc_66",
-        domain: "Insight",
+        domain: "Insight – Reporting",
         type: "multiple",
         question: "Which are valid ways to visualize CMDB data in ServiceNow? (Choose TWO)",
         options: [
@@ -928,7 +928,7 @@ const quizCategories = {
       },
       {
         id: "lc_67",
-        domain: "CSDM",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "What does CSDM stand for?",
         options: [
@@ -942,7 +942,7 @@ const quizCategories = {
       },
       {
         id: "lc_68",
-        domain: "CSDM",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "What is the primary goal of following the CSDM framework?",
         options: [
@@ -956,7 +956,7 @@ const quizCategories = {
       },
       {
         id: "lc_69",
-        domain: "CSDM",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "Which CSDM domain contains foundational data supporting all others?",
         options: [
@@ -970,7 +970,7 @@ const quizCategories = {
       },
       {
         id: "lc_70",
-        domain: "CSDM",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "How many CSDM layers are in the data model?",
         options: [
@@ -984,7 +984,7 @@ const quizCategories = {
       },
       {
         id: "lc_71",
-        domain: "CSDM",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "What does 'CSDM-compliant' mean for ServiceNow products?",
         options: [
@@ -998,7 +998,7 @@ const quizCategories = {
       },
       {
         id: "lc_72",
-        domain: "CSDM",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "What are the three main service types in CSDM?",
         options: [
@@ -1012,7 +1012,7 @@ const quizCategories = {
       },
       {
         id: "lc_73",
-        domain: "CSDM",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "What key principle guided CSDM to 'prescribe data relationships'?",
         options: [
@@ -1026,7 +1026,7 @@ const quizCategories = {
       },
       {
         id: "lc_74",
-        domain: "CSDM",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "What does CSDM ensure about data integrations?",
         options: [
@@ -1040,7 +1040,7 @@ const quizCategories = {
       },
       {
         id: "lc_75",
-        domain: "CSDM",
+        domain: "CSDM – Domains & Objects",
         type: "multiple",
         question: "Which are valid CSDM data domains? (Choose THREE)",
         options: [
@@ -1059,7 +1059,7 @@ const quizCategories = {
     questions: [
       {
         id: "e1_1",
-        domain: "Govern",
+        domain: "CSDM – Domains & Objects",
         type: "multiple",
         question: "A CMDB Administrator is beginning the journey of populating the CMDB and needs to verify that any data which is no longer useful/applicable is removed. Which governance management tool will accomplish this?",
         options: [
@@ -1074,7 +1074,7 @@ const quizCategories = {
       },
       {
         id: "e1_2",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "multiple",
         question: "What types of policies can be created within CMDB Data Manager? (Choose 2)",
         options: [
@@ -1088,7 +1088,7 @@ const quizCategories = {
       },
       {
         id: "e1_3",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "multiple",
         question: "A CMDB Administrator wants to educate the team on the various actions that can be performed within the CMDB Workspace. What actions can be initiated from the CMDB Workspace? (Choose 2)",
         options: [
@@ -1102,7 +1102,7 @@ const quizCategories = {
       },
       {
         id: "e1_4",
-        domain: "Ingest",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "A CMDB Administrator changes the query for the SCCM Service Graph Connector. What is the impact of this change?",
         options: [
@@ -1115,7 +1115,7 @@ const quizCategories = {
       },
       {
         id: "e1_5",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "Using existing baseline Data Manager policies, what condition must a CI meet before it can be archived or deleted?",
         options: [
@@ -1129,7 +1129,7 @@ const quizCategories = {
       },
       {
         id: "e1_6",
-        domain: "CSDM",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "A CSDM Data Manager needs metrics on the alignment of product models, locations, and business units with best practices. Which tab in the CSDM Data Foundations Dashboard provides this information?",
         options: [
@@ -1144,7 +1144,7 @@ const quizCategories = {
       },
       {
         id: "e1_7",
-        domain: "Ingest",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "User endpoint devices are imported into the CMDB and populate the 'Assigned to' field on the Computer CI. The Asset team wants the 'Assigned to' field populated on the related Asset. What action does a Configuration Analyst take to achieve this in an automated way?",
         options: [
@@ -1157,7 +1157,7 @@ const quizCategories = {
       },
       {
         id: "e1_8",
-        domain: "Govern",
+        domain: "Govern – Health",
         type: "single",
         question: "A CMDB Administrator is asked to clean up the CMDB duplicates. What is the preferred way to manage this task?",
         options: [
@@ -1170,7 +1170,7 @@ const quizCategories = {
       },
       {
         id: "e1_9",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "A CMDB Administrator wants to ensure all short-lived CIs that have not been discovered in the past week are removed. After retiring the CI records, which recommended action does the CMDB Administrator take?",
         options: [
@@ -1183,7 +1183,7 @@ const quizCategories = {
       },
       {
         id: "e1_10",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "A CMDB Administrator group aims to establish a process for receiving task notifications when the Support Group or Managed By Group fields are not populated for operational Linux servers. Which ServiceNow modules can be leveraged to configure recommended fields and generate task records?",
         options: [
@@ -1197,7 +1197,7 @@ const quizCategories = {
       },
       {
         id: "e1_11",
-        domain: "Insight",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "A CMDB Administrator is asked to create a query using the CMDB Query Builder that displays all operational CIs belonging to a specific application service. Which steps provide the desired outcome?",
         options: [
@@ -1210,7 +1210,7 @@ const quizCategories = {
       },
       {
         id: "e1_12",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "multiple",
         question: "What is the value of using the CMDB in security operations? (Choose 2)",
         options: [
@@ -1224,7 +1224,7 @@ const quizCategories = {
       },
       {
         id: "e1_13",
-        domain: "Configuration",
+        domain: "Govern – Health",
         type: "single",
         question: "A CMDB Administrator needs to set a CI Class as a Principal Class. Which CI Class Manager tab would need to be accessed?",
         options: [
@@ -1237,7 +1237,7 @@ const quizCategories = {
       },
       {
         id: "e1_14",
-        domain: "Configuration",
+        domain: "Govern – Health",
         type: "single",
         question: "An organization utilizes multiple data sources to update its CMDB. A high-priority data source stops updating records. Which configuration can be used to allow a lower-priority data source to update records after a specified period of inactivity from the higher-priority source?",
         options: [
@@ -1251,7 +1251,7 @@ const quizCategories = {
       },
       {
         id: "e1_15",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "A CMDB Administrator wants to leverage the Staleness metric from the CMDB Health Dashboard - Correctness Scorecard. What is the default duration of this metric?",
         options: [
@@ -1265,7 +1265,7 @@ const quizCategories = {
       },
       {
         id: "e1_16",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "Drag and drop the CMDB Health Dashboard metric to the description: Which metric measures CMDB records that represent the same physical or logical asset multiple times?",
         options: [
@@ -1279,7 +1279,7 @@ const quizCategories = {
       },
       {
         id: "e1_17",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "multiple",
         question: "The Configuration Management team has developed a healthy CMDB with discovered infrastructure data and Service Mapping. How will these improvements enhance the change management process? (Choose 2)",
         options: [
@@ -1293,7 +1293,7 @@ const quizCategories = {
       },
       {
         id: "e1_18",
-        domain: "Ingest",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "Which management tool is an automated agent-based solution running patterns?",
         options: [
@@ -1307,7 +1307,7 @@ const quizCategories = {
       },
       {
         id: "e1_19",
-        domain: "Govern",
+        domain: "Insight – Reporting",
         type: "single",
         question: "A CMDB Administrator has a report listing all CMDB Services without an owner and wants to use a Playbook. What Governance process play can prevent this from recurring?",
         options: [
@@ -1320,7 +1320,7 @@ const quizCategories = {
       },
       {
         id: "e1_20",
-        domain: "Configuration",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "A CMDB Administrator is creating technical documentation including attributes, IRE rules, and suggested relationships. Which central location is used to collect this information?",
         options: [
@@ -1334,7 +1334,7 @@ const quizCategories = {
       },
       {
         id: "e1_21",
-        domain: "Insight",
+        domain: "CMDB Architecture",
         type: "single",
         question: "Where can a CMDB 360/Multisource CMDB Saved Query be viewed and created in the CMDB Workspace?",
         options: [
@@ -1348,7 +1348,7 @@ const quizCategories = {
       },
       {
         id: "e1_22",
-        domain: "Govern",
+        domain: "Govern – Health",
         type: "multiple",
         question: "A CMDB Configuration Manager sets up a certification policy filter: Server table, OS contains 'Server' OR OS contains 'Linux'. Which operating systems are affected? (Choose 3)",
         options: [
@@ -1362,7 +1362,7 @@ const quizCategories = {
       },
       {
         id: "e1_23",
-        domain: "Configuration",
+        domain: "CI Classes & Tables",
         type: "single",
         question: "A Configuration Manager needs to restrict the number of classes available in a CI reference field on an incident form. How does the Manager set Principal Classes?",
         options: [
@@ -1376,7 +1376,7 @@ const quizCategories = {
       },
       {
         id: "e1_24",
-        domain: "Insight",
+        domain: "Insight – Reporting",
         type: "multiple",
         question: "A CMDB Administrator is comparing the Unified Map to the Service Mapping map. What are additional capabilities of the Unified Map? (Choose 2)",
         options: [
@@ -1390,7 +1390,7 @@ const quizCategories = {
       },
       {
         id: "e1_25",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "multiple",
         question: "Which default user groups are available when setting up a CMDB Data Manager policy with Assignment type 'User Group Field'? (Choose 2)",
         options: [
@@ -1404,7 +1404,7 @@ const quizCategories = {
       },
       {
         id: "e1_26",
-        domain: "CSDM",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "A CMDB Administrator aims to utilize CSDM life cycle field mappings. What is the next step after selecting the Enable Life Cycle Sync button?",
         options: [
@@ -1417,7 +1417,7 @@ const quizCategories = {
       },
       {
         id: "e1_27",
-        domain: "Ingest",
+        domain: "Insight – Reporting",
         type: "single",
         question: "The Configuration Management team wants to use CMDB 360/Multisource CMDB for all CI data. What must be true for CMDB 360 to report on and analyze that data?",
         options: [
@@ -1431,7 +1431,7 @@ const quizCategories = {
       },
       {
         id: "e1_28",
-        domain: "Configuration",
+        domain: "CMDB Architecture",
         type: "single",
         question: "A CMDB Administrator wants to ensure that only relevant CIs from managed classes are shown on Incident, Problem, and Change records. Which checkbox needs to be checked in CI Class Manager?",
         options: [
@@ -1445,7 +1445,7 @@ const quizCategories = {
       },
       {
         id: "e1_29",
-        domain: "Insight",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "Where can an administrator perform Natural Language Queries (NLQ)?",
         options: [
@@ -1459,7 +1459,7 @@ const quizCategories = {
       },
       {
         id: "e1_30",
-        domain: "Configuration",
+        domain: "CMDB Architecture",
         type: "single",
         question: "A Windows server is reclassified from the Server table to the Windows Server table when processed through IRE. Which process occurred?",
         options: [
@@ -1473,7 +1473,7 @@ const quizCategories = {
       },
       {
         id: "e1_31",
-        domain: "Govern",
+        domain: "Govern – Health",
         type: "multiple",
         question: "How do CMDB management tools and features within the CMDB governance pillar help organizations? (Choose 2)",
         options: [
@@ -1487,7 +1487,7 @@ const quizCategories = {
       },
       {
         id: "e1_32",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "multiple",
         question: "A Configuration Manager wants to manage manually maintained data attributes of CIs. Which group values are automatically synchronized on CIs using Technology Management Offerings and dynamic CI groups? (Choose 2)",
         options: [
@@ -1501,7 +1501,7 @@ const quizCategories = {
       },
       {
         id: "e1_33",
-        domain: "CSDM",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "A CSDM Data Manager needs metrics on the alignment of Technology Management Services and Technology Management Offerings with best practices. Which tab in the CSDM Data Foundation Dashboard provides this information?",
         options: [
@@ -1515,7 +1515,7 @@ const quizCategories = {
       },
       {
         id: "e1_34",
-        domain: "Configuration",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "A CMDB Administrator needs to define a new CI class to track new equipment. Which action adds a new CI class and ensures proper CMDB structure integration?",
         options: [
@@ -1529,7 +1529,7 @@ const quizCategories = {
       },
       {
         id: "e1_35",
-        domain: "Govern",
+        domain: "Govern – Dashboards",
         type: "single",
         question: "A CMDB Administrator seeks to understand tools for preventing and remediating duplicate CIs. Which tool offers a solution to resolve de-duplication tasks in bulk?",
         options: [
@@ -1543,7 +1543,7 @@ const quizCategories = {
       },
       {
         id: "e1_36",
-        domain: "Ingest",
+        domain: "CSDM – Domains & Objects",
         type: "multiple",
         question: "What are the characteristics or functions of ServiceNow IntegrationHub ETL? (Choose 2)",
         options: [
@@ -1557,7 +1557,7 @@ const quizCategories = {
       },
       {
         id: "e1_37",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "A CMDB Administrator needs to ingest relevant data from Microsoft SCCM into the CMDB. Which ingestion method brings the fastest time to value?",
         options: [
@@ -1571,7 +1571,7 @@ const quizCategories = {
       },
       {
         id: "e1_38",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "A CMDB Administrator would like to minimize stale CIs in the CMDB. Which CMDB Health Dashboard scorecard displays this information?",
         options: [
@@ -1584,7 +1584,7 @@ const quizCategories = {
       },
       {
         id: "e1_39",
-        domain: "Configuration",
+        domain: "Ingest – Other Tools",
         type: "single",
         question: "Two new CI records are imported. CI1's name matches an existing CI. CI2's IP address matches an existing CI. Based on identification rules with 'name' as a criterion attribute, which is correct?",
         options: [
@@ -1598,7 +1598,7 @@ const quizCategories = {
       },
       {
         id: "e1_40",
-        domain: "Insight",
+        domain: "Govern – Dashboards",
         type: "multiple",
         question: "A CMDB Administrator utilizing the CMDB Data Foundations Dashboard wants to run a playbook. Which types of documentation can they expect? (Choose 2)",
         options: [
@@ -1612,7 +1612,7 @@ const quizCategories = {
       },
       {
         id: "e1_41",
-        domain: "CSDM",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "Which definition best describes an Application Service?",
         options: [
@@ -1625,7 +1625,7 @@ const quizCategories = {
       },
       {
         id: "e1_42",
-        domain: "Insight",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "A CMDB Administrator knows that the CMDB Data Foundation Dashboard is a resource to monitor and improve data quality. What is a benefit of this dashboard?",
         options: [
@@ -1638,7 +1638,7 @@ const quizCategories = {
       },
       {
         id: "e1_43",
-        domain: "Insight",
+        domain: "Ingest – Other Tools",
         type: "single",
         question: "Why would a CMDB Manager use CMDB 360/Multisource CMDB?",
         options: [
@@ -1652,7 +1652,7 @@ const quizCategories = {
       },
       {
         id: "e1_44",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "The Configuration Management team wants to confirm that all servers in the CMDB actually exist in the data center. Which CMDB Data Manager policy type would the team create?",
         options: [
@@ -1667,7 +1667,7 @@ const quizCategories = {
       },
       {
         id: "e1_45",
-        domain: "Govern",
+        domain: "Govern – Health",
         type: "single",
         question: "A CMDB Administrator has similar de-duplication tasks that need to be remediated in bulk. How does the Administrator achieve this?",
         options: [
@@ -1681,7 +1681,7 @@ const quizCategories = {
       },
       {
         id: "e1_46",
-        domain: "Govern",
+        domain: "Govern – Health",
         type: "single",
         question: "The CMDB Configuration Management team wants to manage de-duplication tasks from IRE. In which area of the CMDB Workspace can they locate these tasks?",
         options: [
@@ -1694,7 +1694,7 @@ const quizCategories = {
       },
       {
         id: "e1_47",
-        domain: "Configuration",
+        domain: "CMDB Architecture",
         type: "single",
         question: "A Configuration Management team has decided to start using CMDB 360/Multisource CMDB. Which system property must be enabled?",
         options: [
@@ -1708,7 +1708,7 @@ const quizCategories = {
       },
       {
         id: "e1_48",
-        domain: "CSDM",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "A Configuration Management Governance team is transitioning from legacy CMDB status fields to CSDM life cycle status fields. Which table can be modified?",
         options: [
@@ -1722,7 +1722,7 @@ const quizCategories = {
       },
       {
         id: "e1_49",
-        domain: "Ingest",
+        domain: "Ingest – Other Tools",
         type: "single",
         question: "A CMDB Administrator has imported data from a third-party source using a Service Graph Connector and wants to review field-to-field mappings. Which feature will show that information?",
         options: [
@@ -1735,7 +1735,7 @@ const quizCategories = {
       },
       {
         id: "e1_50",
-        domain: "Insight",
+        domain: "Govern – Dashboards",
         type: "multiple",
         question: "A CMDB Administrator is considering using playbooks on the CMDB Data Foundation Dashboard. What are the benefits? (Choose 2)",
         options: [
@@ -1749,7 +1749,7 @@ const quizCategories = {
       },
       {
         id: "e1_51",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "A CMDB Administrator is managing group data from both CI Class Manager and a Technical Service Offering. CI Class Manager: Managed by Group = Enterprise IT Services. Technical Service Offering: Managed by Group = Windows Support; Change Group = Change Management Team. What would be the Managed By Group?",
         options: [
@@ -1762,7 +1762,7 @@ const quizCategories = {
       },
       {
         id: "e1_52",
-        domain: "Insight",
+        domain: "Govern – Dashboards",
         type: "single",
         question: "A CMDB Administrator viewing the CMDB Data Foundations Dashboard notices the Unique Locations Result percentage is low. What is the recommended process?",
         options: [
@@ -1776,7 +1776,7 @@ const quizCategories = {
       },
       {
         id: "e1_53",
-        domain: "Ingest",
+        domain: "CSDM – Relationships",
         type: "multiple",
         question: "An Asset Manager wants to ensure Asset and CI records are synchronized automatically. How? (Choose 2)",
         options: [
@@ -1790,7 +1790,7 @@ const quizCategories = {
       },
       {
         id: "e1_54",
-        domain: "Govern",
+        domain: "Govern – Health",
         type: "single",
         question: "After a successful CMDB with integrated infrastructure data and Service Mapping, which field on a Change Request form is automatically populated after a CI is selected?",
         options: [
@@ -1805,7 +1805,7 @@ const quizCategories = {
       },
       {
         id: "e1_55",
-        domain: "Configuration",
+        domain: "CI Classes & Tables",
         type: "multiple",
         question: "A Windows administration team wants to group CIs using CMDB groups. Which methods can be used? (Choose 2)",
         options: [
@@ -1819,7 +1819,7 @@ const quizCategories = {
       },
       {
         id: "e1_56",
-        domain: "Configuration",
+        domain: "Govern – Health",
         type: "single",
         question: "A CMDB Administrator sees the Health Inclusion Rules tab in CI Class Manager. How are these rules utilized by the IRE?",
         options: [
@@ -1832,7 +1832,7 @@ const quizCategories = {
       },
       {
         id: "e1_57",
-        domain: "CSDM",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "A health organization must track regulated patient information and its relation to Business Applications. Which action does CSDM recommend?",
         options: [
@@ -1845,7 +1845,7 @@ const quizCategories = {
       },
       {
         id: "e1_58",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "A data center has many servers. The CMDB Administrator wants to confirm that all servers exist. Which Data Manager policy type?",
         options: [
@@ -1859,7 +1859,7 @@ const quizCategories = {
       },
       {
         id: "e1_59",
-        domain: "Configuration",
+        domain: "CMDB Architecture",
         type: "single",
         question: "Which is the starting prefix for all custom CMDB tables?",
         options: [
@@ -1873,7 +1873,7 @@ const quizCategories = {
       },
       {
         id: "e1_60",
-        domain: "Ingest",
+        domain: "CSDM – Relationships",
         type: "multiple",
         question: "ServiceNow Event Management benefits from a well-maintained CMDB. What are key advantages? (Choose 2)",
         options: [
@@ -1887,7 +1887,7 @@ const quizCategories = {
       },
       {
         id: "e1_61",
-        domain: "Configuration",
+        domain: "CMDB Architecture",
         type: "multiple",
         question: "A Configuration Manager needs to update identification rules. Where can they view and configure existing rules? (Choose 2)",
         options: [
@@ -1901,7 +1901,7 @@ const quizCategories = {
       },
       {
         id: "e1_62",
-        domain: "Ingest",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "Which application service type is recommended for mission-critical application services that require a precise approach using patterns?",
         options: [
@@ -1915,7 +1915,7 @@ const quizCategories = {
       },
       {
         id: "e1_63",
-        domain: "CSDM",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "A hospital has received a new CT Scanner. The team created a catalog item for scheduling. What CSDM domain should the catalog item be mapped to?",
         options: [
@@ -1930,7 +1930,7 @@ const quizCategories = {
       },
       {
         id: "e1_64",
-        domain: "CSDM",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "An Enterprise Architect of a financial services company wants to track their capabilities. Which CSDM 5 domain is used?",
         options: [
@@ -1945,7 +1945,7 @@ const quizCategories = {
       },
       {
         id: "e1_65",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "Which field is used to calculate the staleness metric duration?",
         options: [
@@ -1960,7 +1960,7 @@ const quizCategories = {
       },
       {
         id: "e1_66",
-        domain: "CSDM",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "A CMDB Architect intends to populate the CMDB using CSDM guidance for the Crawl Stage. Which key stakeholders should be involved?",
         options: [
@@ -1973,7 +1973,7 @@ const quizCategories = {
       },
       {
         id: "e1_67",
-        domain: "Insight",
+        domain: "Govern – Dashboards",
         type: "single",
         question: "A CMDB Administrator sees that ServiceNow offers Remediation Playbooks on the CMDB Data Foundations Dashboard. How can Playbooks assist?",
         options: [
@@ -1986,7 +1986,7 @@ const quizCategories = {
       },
       {
         id: "e1_68",
-        domain: "Insight",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "What is the relationship between an application and a server?",
         options: [
@@ -2000,7 +2000,7 @@ const quizCategories = {
       },
       {
         id: "e1_69",
-        domain: "Ingest",
+        domain: "Govern – Health",
         type: "single",
         question: "An organization needs to maintain non-discoverable attributes like warranty expiration dates for hardware CIs. Which method ensures accurate maintenance?",
         options: [
@@ -2013,7 +2013,7 @@ const quizCategories = {
       },
       {
         id: "e1_70",
-        domain: "Insight",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "A Service Desk Manager wants to use the Unified Map to find active incidents or problems for a selected CI. Which panel gives visibility?",
         options: [
@@ -2027,7 +2027,7 @@ const quizCategories = {
       },
       {
         id: "e1_71",
-        domain: "CSDM",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "A Service Portfolio Manager wants to know what Application Services their Business Service Offerings depend on. What CSDM stage maps this?",
         options: [
@@ -2042,7 +2042,7 @@ const quizCategories = {
       },
       {
         id: "e1_72",
-        domain: "Govern",
+        domain: "Govern – Dashboards",
         type: "single",
         question: "A CMDB Administrator needs to track which CIs and CI classes are missing key data. Which CMDB Health Dashboard scorecard supports this?",
         options: [
@@ -2055,7 +2055,7 @@ const quizCategories = {
       },
       {
         id: "e1_73",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "A team member ensures accuracy and completeness of CI data, maintains data quality, and resolves discrepancies. Which role is responsible?",
         options: [
@@ -2069,7 +2069,7 @@ const quizCategories = {
       },
       {
         id: "e1_74",
-        domain: "Insight",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "A CMDB Administrator needs insights into how their CMDB is configured according to ServiceNow recommended practice. Which should be used?",
         options: [
@@ -2083,7 +2083,7 @@ const quizCategories = {
       },
       {
         id: "e1_75",
-        domain: "CSDM",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "A customer wants to model business applications capturing PII data. Based on these requirements, which CMDB class should be leveraged?",
         options: [
@@ -2102,7 +2102,7 @@ const quizCategories = {
     questions: [
       {
         id: "e2_1",
-        domain: "CSDM",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "A CMDB Architect intends to build a CMDB using CSDM guidance. Which CMDB tables will the architect use to build the CSDM Sell/Consume domain?",
         options: [
@@ -2115,7 +2115,7 @@ const quizCategories = {
       },
       {
         id: "e2_2",
-        domain: "Ingest",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "Which application service type is recommended for mission-critical application services that require a precise approach using patterns?",
         options: [
@@ -2129,7 +2129,7 @@ const quizCategories = {
       },
       {
         id: "e2_3",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "A CMDB Administrator would like to minimize stale CIs in the CMDB. Which CMDB Health Dashboard scorecard displays this information?",
         options: [
@@ -2142,7 +2142,7 @@ const quizCategories = {
       },
       {
         id: "e2_4",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "A CMDB Data Owner wants better insights on data sources. After installing Service Graph Connector Central plugin, which workspace has the new tab?",
         options: [
@@ -2155,7 +2155,7 @@ const quizCategories = {
       },
       {
         id: "e2_5",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "A Configuration Manager needs a policy to remove records from a CI Class while retaining the ability to restore them within a specified period. Which policy type?",
         options: [
@@ -2169,7 +2169,7 @@ const quizCategories = {
       },
       {
         id: "e2_6",
-        domain: "Govern",
+        domain: "Govern – Health",
         type: "single",
         question: "A CMDB Administrator is asked to clean up CMDB duplicates. What is the preferred way to manage this?",
         options: [
@@ -2182,7 +2182,7 @@ const quizCategories = {
       },
       {
         id: "e2_7",
-        domain: "CSDM",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "A Business Relationship Manager wants to implement Service Portfolio Management (SPM) and present offerings to business consumers. Which CSDM Domain?",
         options: [
@@ -2196,7 +2196,7 @@ const quizCategories = {
       },
       {
         id: "e2_8",
-        domain: "Insight",
+        domain: "Insight – Reporting",
         type: "single",
         question: "A Service Owner needs to view related items like Active Incidents and Planned Changes on the Unified Map home node. Which work area?",
         options: [
@@ -2210,7 +2210,7 @@ const quizCategories = {
       },
       {
         id: "e2_9",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "multiple",
         question: "Which are CMDB Data Manager end of life policy types? (Choose 2)",
         options: [
@@ -2225,7 +2225,7 @@ const quizCategories = {
       },
       {
         id: "e2_10",
-        domain: "Insight",
+        domain: "Govern – Dashboards",
         type: "multiple",
         question: "A CMDB Administrator wants to leverage the CMDB Data Foundations Dashboard. What are benefits? (Choose 2)",
         options: [
@@ -2239,7 +2239,7 @@ const quizCategories = {
       },
       {
         id: "e2_11",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "A CMDB Configuration Manager intends to implement Data Manager delete and archive policies for servers in the New York datacenter. In which lifecycle state would servers be affected?",
         options: [
@@ -2253,7 +2253,7 @@ const quizCategories = {
       },
       {
         id: "e2_12",
-        domain: "Insight",
+        domain: "Govern – Lifecycle",
         type: "multiple",
         question: "A Configuration Manager wants to explore CMDB 360 saved queries. What insights are gained? (Choose 2)",
         options: [
@@ -2268,7 +2268,7 @@ const quizCategories = {
       },
       {
         id: "e2_13",
-        domain: "Govern",
+        domain: "Govern – Health",
         type: "single",
         question: "The CMDB team wants to manage de-duplication tasks from IRE. Where in the CMDB Workspace can they locate these?",
         options: [
@@ -2281,7 +2281,7 @@ const quizCategories = {
       },
       {
         id: "e2_14",
-        domain: "Ingest",
+        domain: "Govern – Health",
         type: "single",
         question: "An organization needs to maintain non-discoverable attributes like warranty expiration dates. Which method ensures accurate maintenance?",
         options: [
@@ -2294,7 +2294,7 @@ const quizCategories = {
       },
       {
         id: "e2_15",
-        domain: "CSDM",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "A Manager needs information on establishing relationships between Infrastructure CIs, Technology Management Offerings, and Application Services. Which CSDM domain?",
         options: [
@@ -2309,7 +2309,7 @@ const quizCategories = {
       },
       {
         id: "e2_16",
-        domain: "Govern",
+        domain: "Govern – Dashboards",
         type: "single",
         question: "Which tool offers insight into duplicate CIs within the CMDB?",
         options: [
@@ -2323,7 +2323,7 @@ const quizCategories = {
       },
       {
         id: "e2_17",
-        domain: "Insight",
+        domain: "Govern – Lifecycle",
         type: "multiple",
         question: "CMDB Data Foundations Dashboard shows low scores. Which actions can improve CMDB Health? (Choose 2)",
         options: [
@@ -2337,7 +2337,7 @@ const quizCategories = {
       },
       {
         id: "e2_18",
-        domain: "Ingest",
+        domain: "Ingest – Other Tools",
         type: "single",
         question: "A CMDB Administrator needs the fastest time to value for importing Windows computer data from SCCM. Which tool?",
         options: [
@@ -2351,7 +2351,7 @@ const quizCategories = {
       },
       {
         id: "e2_19",
-        domain: "Configuration",
+        domain: "CSDM – Domains & Objects",
         type: "multiple",
         question: "An organization is updating the CMDB to include new IoT devices. Which roles are needed to add or remove Principal Classes? (Choose 2)",
         options: [
@@ -2365,7 +2365,7 @@ const quizCategories = {
       },
       {
         id: "e2_20",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "The Configuration Management team wants to confirm that all servers are correctly associated with their location. Which Data Manager policy type?",
         options: [
@@ -2380,7 +2380,7 @@ const quizCategories = {
       },
       {
         id: "e2_21",
-        domain: "Configuration",
+        domain: "Govern – Health",
         type: "single",
         question: "The Server class uses a dynamic reconciliation rule of 'lowest value' for Disk Space. The Windows Server class uses 'most reported'. Given: Tivoli 75, ServiceNow 75, LANDesk 50, Altiris 80. What value for Windows Server?",
         options: [
@@ -2393,7 +2393,7 @@ const quizCategories = {
       },
       {
         id: "e2_22",
-        domain: "Ingest",
+        domain: "CSDM – Relationships",
         type: "multiple",
         question: "An Asset Manager wants Asset and CI records synchronized automatically. How? (Choose 2)",
         options: [
@@ -2407,7 +2407,7 @@ const quizCategories = {
       },
       {
         id: "e2_23",
-        domain: "Ingest",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "User endpoint devices populate 'Assigned to' on Computer CIs. The Asset team wants it populated on the related Asset. What action?",
         options: [
@@ -2420,7 +2420,7 @@ const quizCategories = {
       },
       {
         id: "e2_24",
-        domain: "CSDM",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "A retail organization needs incidents affecting customer-facing services resolved quickly. Which CSDM attribute prioritizes these services?",
         options: [
@@ -2434,7 +2434,7 @@ const quizCategories = {
       },
       {
         id: "e2_25",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "The Change Management team wants to implement a Change across multiple CIs at the same time. Which field needs to be populated with a dynamic CI group?",
         options: [
@@ -2447,7 +2447,7 @@ const quizCategories = {
       },
       {
         id: "e2_26",
-        domain: "CSDM",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "A company wants to track regulatory compliance. What is the purpose of an information object in CSDM?",
         options: [
@@ -2460,7 +2460,7 @@ const quizCategories = {
       },
       {
         id: "e2_27",
-        domain: "Insight",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "Where can an administrator perform Natural Language Queries (NLQ)?",
         options: [
@@ -2474,7 +2474,7 @@ const quizCategories = {
       },
       {
         id: "e2_28",
-        domain: "Configuration",
+        domain: "Ingest – Other Tools",
         type: "single",
         question: "Two new CIs are imported. CI1's name matches an existing CI. CI2's IP matches an existing CI. Based on identification rules with 'name' as criterion, which is correct?",
         options: [
@@ -2486,7 +2486,7 @@ const quizCategories = {
       },
       {
         id: "e2_29",
-        domain: "Configuration",
+        domain: "CI Classes & Tables",
         type: "single",
         question: "A CMDB Administrator is working in CI Class Manager on the Basic Info tab. How can the class be set as a Principal Class?",
         options: [
@@ -2499,7 +2499,7 @@ const quizCategories = {
       },
       {
         id: "e2_30",
-        domain: "CSDM",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "A Configuration Manager implementing end-to-end service modeling wants guidance on status and playbooks. What does the Manager reference?",
         options: [
@@ -2513,7 +2513,7 @@ const quizCategories = {
       },
       {
         id: "e2_31",
-        domain: "CSDM",
+        domain: "CSDM – Relationships",
         type: "multiple",
         question: "The Incident Process Owner asks which CSDM classes are used on the Incident form. Which are appropriate? (Choose 2)",
         options: [
@@ -2527,7 +2527,7 @@ const quizCategories = {
       },
       {
         id: "e2_32",
-        domain: "Configuration",
+        domain: "CMDB Architecture",
         type: "single",
         question: "A CMDB Administrator needs an application identification rule that considers the same application installed more than once on the same server. Which criterion attribute?",
         options: [
@@ -2542,7 +2542,7 @@ const quizCategories = {
       },
       {
         id: "e2_33",
-        domain: "Insight",
+        domain: "CMDB Architecture",
         type: "single",
         question: "Where can a CMDB 360/Multisource CMDB Saved Query be viewed and created in the CMDB Workspace?",
         options: [
@@ -2556,7 +2556,7 @@ const quizCategories = {
       },
       {
         id: "e2_34",
-        domain: "Configuration",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "A CMDB CI Class Owner responsible for Windows Servers needs to manage the class. Which CI Class Manager feature helps?",
         options: [
@@ -2569,7 +2569,7 @@ const quizCategories = {
       },
       {
         id: "e2_35",
-        domain: "CSDM",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "A Configuration Management Governance team is transitioning from legacy CMDB status fields to CSDM life cycle status fields. Which table can be modified?",
         options: [
@@ -2583,7 +2583,7 @@ const quizCategories = {
       },
       {
         id: "e2_36",
-        domain: "Ingest",
+        domain: "Govern – Health",
         type: "single",
         question: "A CMDB Administrator needs to prevent duplicate CI creation from import sets loading vendor shipment files. How?",
         options: [
@@ -2597,7 +2597,7 @@ const quizCategories = {
       },
       {
         id: "e2_37",
-        domain: "Govern",
+        domain: "Insight – Reporting",
         type: "single",
         question: "The CMDB Health Dashboard is based on three KPIs. Which KPI does 'Required fields' belong to?",
         options: [
@@ -2610,7 +2610,7 @@ const quizCategories = {
       },
       {
         id: "e2_38",
-        domain: "Configuration",
+        domain: "CMDB Architecture",
         type: "single",
         question: "When setting up CMDB 360, which system property enables capturing CMDB 360 data for CIs from non-CMDB classes?",
         options: [
@@ -2624,7 +2624,7 @@ const quizCategories = {
       },
       {
         id: "e2_39",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "A CMDB Administrator notices CIs do not have a support group. How can the support group be automatically populated and maintained?",
         options: [
@@ -2638,7 +2638,7 @@ const quizCategories = {
       },
       {
         id: "e2_40",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "Where does a user review and manage generated tasks after configuring CMDB Data Manager policies?",
         options: [
@@ -2652,7 +2652,7 @@ const quizCategories = {
       },
       {
         id: "e2_41",
-        domain: "Configuration",
+        domain: "Govern – Health",
         type: "multiple",
         question: "A global enterprise integrates data from multiple discovery sources, causing duplicate and inconsistent CIs. What actions does the CMDB team take? (Choose 2)",
         options: [
@@ -2666,7 +2666,7 @@ const quizCategories = {
       },
       {
         id: "e2_42",
-        domain: "Insight",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "A Configuration Manager in the CMDB Workspace wants to see how CIs are connected. Which tool can be used?",
         options: [
@@ -2679,7 +2679,7 @@ const quizCategories = {
       },
       {
         id: "e2_43",
-        domain: "Govern",
+        domain: "Ingest – Other Tools",
         type: "single",
         question: "A CMDB team has noticed hardware CIs missing serial numbers. They need a structured approach. Which accomplishes this?",
         options: [
@@ -2692,7 +2692,7 @@ const quizCategories = {
       },
       {
         id: "e2_44",
-        domain: "Ingest",
+        domain: "Ingest – Other Tools",
         type: "multiple",
         question: "A ServiceNow Administrator wants to implement Service Graph Connectors. Which categories of connectors are available? (Choose 2)",
         options: [
@@ -2706,7 +2706,7 @@ const quizCategories = {
       },
       {
         id: "e2_45",
-        domain: "Configuration",
+        domain: "CMDB Architecture",
         type: "single",
         question: "Using CI Class Manager, the Tomcat identification rule uses Class and Install Directory. Which identifier entry configuration must be checked to attempt a match using the Application parent rule if Tomcat rule fails?",
         options: [
@@ -2720,7 +2720,7 @@ const quizCategories = {
       },
       {
         id: "e2_46",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "Which product automatically identifies devices and applications in the network, populating the CMDB?",
         options: [
@@ -2734,7 +2734,7 @@ const quizCategories = {
       },
       {
         id: "e2_47",
-        domain: "Configuration",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "A Configuration Management team needs to prevent duplicate server records. Server records are identified via IRE. Where are identification rules configured?",
         options: [
@@ -2748,7 +2748,7 @@ const quizCategories = {
       },
       {
         id: "e2_48",
-        domain: "Govern",
+        domain: "Govern – Health",
         type: "single",
         question: "Which factor is most critical for successfully operationalizing the CMDB in ServiceNow?",
         options: [
@@ -2762,7 +2762,7 @@ const quizCategories = {
       },
       {
         id: "e2_49",
-        domain: "Govern",
+        domain: "Govern – Health",
         type: "single",
         question: "A Configuration Management Process Owner needs policy tasks correctly assigned and aligned with the group attribute in CI Class Manager. Which field is recommended?",
         options: [
@@ -2776,7 +2776,7 @@ const quizCategories = {
       },
       {
         id: "e2_50",
-        domain: "Configuration",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "A CMDB CI Class Owner needs to change the icon for the UNIX Server class. Which CI Class Manager tab?",
         options: [
@@ -2790,7 +2790,7 @@ const quizCategories = {
       },
       {
         id: "e2_51",
-        domain: "Insight",
+        domain: "CSDM – Relationships",
         type: "multiple",
         question: "An organization uses CMDB Query Builder to find application services with a database that has incidents and all related infrastructure. Which steps? (Choose 2)",
         options: [
@@ -2804,7 +2804,7 @@ const quizCategories = {
       },
       {
         id: "e2_52",
-        domain: "Ingest",
+        domain: "Ingest – Other Tools",
         type: "single",
         question: "A CMDB Administrator installed a Service Graph Connector and then customized the mappings. Which is a consequence?",
         options: [
@@ -2817,7 +2817,7 @@ const quizCategories = {
       },
       {
         id: "e2_53",
-        domain: "Ingest",
+        domain: "CSDM – Relationships",
         type: "multiple",
         question: "Which ServiceNow solutions automatically create relationships between CI Applications that are part of an Application Service? (Choose 2)",
         options: [
@@ -2832,7 +2832,7 @@ const quizCategories = {
       },
       {
         id: "e2_54",
-        domain: "Govern",
+        domain: "Insight – Reporting",
         type: "single",
         question: "A Configuration Manager wants to use the CMDB Health Dashboard for a specific region but only sees overall scores. How to get regional scores?",
         options: [
@@ -2845,7 +2845,7 @@ const quizCategories = {
       },
       {
         id: "e2_55",
-        domain: "Govern",
+        domain: "Govern – Dashboards",
         type: "single",
         question: "The CMDB Administrator group seeks to filter specific CI classes on the CMDB Health Dashboard. Which feature?",
         options: [
@@ -2859,7 +2859,7 @@ const quizCategories = {
       },
       {
         id: "e2_56",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "Which CMDB management tool is an organization-built solution using transform maps?",
         options: [
@@ -2873,7 +2873,7 @@ const quizCategories = {
       },
       {
         id: "e2_57",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "Which shows the most complete list of CMDB Data Manager policy types?",
         options: [
@@ -2887,7 +2887,7 @@ const quizCategories = {
       },
       {
         id: "e2_58",
-        domain: "Configuration",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "A CMDB Administrator wants to leverage dynamic reconciliation rules. Which feature must be enabled?",
         options: [
@@ -2901,7 +2901,7 @@ const quizCategories = {
       },
       {
         id: "e2_59",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "multiple",
         question: "How is the CMDB aligned to business processes? (Choose 2)",
         options: [
@@ -2915,7 +2915,7 @@ const quizCategories = {
       },
       {
         id: "e2_60",
-        domain: "Ingest",
+        domain: "Ingest – Other Tools",
         type: "single",
         question: "A Configuration Manager needs to ingest third-party CIs into the CMDB. Which method minimizes technical debt?",
         options: [
@@ -2929,7 +2929,7 @@ const quizCategories = {
       },
       {
         id: "e2_61",
-        domain: "Insight",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "What is the relationship between an application and a server?",
         options: [
@@ -2943,7 +2943,7 @@ const quizCategories = {
       },
       {
         id: "e2_62",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "How does a CMDB Administrator ensure data quality associated with CIs in the CMDB?",
         options: [
@@ -2957,7 +2957,7 @@ const quizCategories = {
       },
       {
         id: "e2_63",
-        domain: "CSDM",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "The ITSM Manager wants to use Technology Management Offerings to populate the support group. What CSDM stage?",
         options: [
@@ -2972,7 +2972,7 @@ const quizCategories = {
       },
       {
         id: "e2_64",
-        domain: "CSDM",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "A Configuration Manager is reviewing CI life cycle, mapping legacy values to CSDM life cycle stages. Where are these reviewed?",
         options: [
@@ -2985,7 +2985,7 @@ const quizCategories = {
       },
       {
         id: "e2_65",
-        domain: "Govern",
+        domain: "Govern – Health",
         type: "multiple",
         question: "A CMDB Administrator is using the Duplicate CI Remediator. Which attributes identify the Main CI? (Choose 2)",
         options: [
@@ -2999,7 +2999,7 @@ const quizCategories = {
       },
       {
         id: "e2_66",
-        domain: "Govern",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "A CMDB Administrator wants to use the CMDB and CSDM Data Foundations Dashboard. Where can it be obtained?",
         options: [
@@ -3013,7 +3013,7 @@ const quizCategories = {
       },
       {
         id: "e2_67",
-        domain: "Insight",
+        domain: "Govern – Dashboards",
         type: "single",
         question: "A CMDB Administrator viewing CMDB Data Foundations Dashboard notices low Unique Locations Result. What is the recommended fix?",
         options: [
@@ -3032,7 +3032,7 @@ const quizCategories = {
     questions: [
       {
         id: "mq_1",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "What does CMDB completeness measure?",
         options: [
@@ -3046,7 +3046,7 @@ const quizCategories = {
       },
       {
         id: "mq_2",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "Which role is accountable for CI class quality?",
         options: [
@@ -3060,7 +3060,7 @@ const quizCategories = {
       },
       {
         id: "mq_3",
-        domain: "Govern",
+        domain: "Govern – Health",
         type: "single",
         question: "Which tool is used for centralized CMDB governance?",
         options: [
@@ -3074,7 +3074,7 @@ const quizCategories = {
       },
       {
         id: "mq_4",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "Which CMDB health metric identifies outdated data?",
         options: [
@@ -3088,7 +3088,7 @@ const quizCategories = {
       },
       {
         id: "mq_5",
-        domain: "Configuration",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "What is the primary function of the Identification and Reconciliation Engine (IRE)?",
         options: [
@@ -3102,7 +3102,7 @@ const quizCategories = {
       },
       {
         id: "mq_6",
-        domain: "Ingest",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "Which tool provides agent-based discovery?",
         options: [
@@ -3116,7 +3116,7 @@ const quizCategories = {
       },
       {
         id: "mq_7",
-        domain: "Ingest",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "What is Service Mapping used for?",
         options: [
@@ -3130,7 +3130,7 @@ const quizCategories = {
       },
       {
         id: "mq_8",
-        domain: "Insight",
+        domain: "Ingest – Other Tools",
         type: "single",
         question: "Which feature allows querying CMDB using plain language?",
         options: [
@@ -3144,7 +3144,7 @@ const quizCategories = {
       },
       {
         id: "mq_9",
-        domain: "CSDM",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "What is CSDM in ServiceNow?",
         options: [
@@ -3158,7 +3158,7 @@ const quizCategories = {
       },
       {
         id: "mq_10",
-        domain: "CSDM",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "Which CSDM concept provides prescriptive guidance?",
         options: [
@@ -3177,7 +3177,7 @@ const quizCategories = {
     questions: [
       {
         id: "id_1",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "multiple",
         question: "Which are business values of CMDB? (Choose 2)",
         options: [
@@ -3191,7 +3191,7 @@ const quizCategories = {
       },
       {
         id: "id_2",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "What is the difference between Data Certification and Attestation policies when managing a CI?",
         options: [
@@ -3205,7 +3205,7 @@ const quizCategories = {
       },
       {
         id: "id_3",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "A Configuration Manager needs to leverage a policy type to automate the creation and assignment of tasks for validating CI data. Which policy type should be used?",
         options: [
@@ -3219,7 +3219,7 @@ const quizCategories = {
       },
       {
         id: "id_4",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "A CMDB Administrator has been tasked with gathering information for a presentation to leadership about Orphan CI and Stale CI metrics. Which scorecard provides this information on the CMDB Health Dashboard?",
         options: [
@@ -3232,7 +3232,7 @@ const quizCategories = {
       },
       {
         id: "id_5",
-        domain: "CSDM",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "A Configuration Manager is planning the implementation of the CMDB. Which is the prescribed CSDM rollout order?",
         options: [
@@ -3246,7 +3246,7 @@ const quizCategories = {
       },
       {
         id: "id_6",
-        domain: "Ingest",
+        domain: "Ingest – Other Tools",
         type: "single",
         question: "A CMDB Administrator needs to import external data and update information from unauthorized sources while ensuring data goes through the IRE. What is the recommended method?",
         options: [
@@ -3259,7 +3259,7 @@ const quizCategories = {
       },
       {
         id: "id_7",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "multiple",
         question: "Configuration Management requires an accurate inventory of devices to be reflected in the CMDB. Which are common use cases for using Agent Client Collector (ACC)? (Choose 2)",
         options: [
@@ -3273,7 +3273,7 @@ const quizCategories = {
       },
       {
         id: "id_8",
-        domain: "Ingest",
+        domain: "Govern – Health",
         type: "single",
         question: "When integrating data into the CMDB using import sets and transform maps, which type of script is added to ensure the data goes through IRE?",
         options: [
@@ -3287,7 +3287,7 @@ const quizCategories = {
       },
       {
         id: "id_9",
-        domain: "Configuration",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "The Apache Web Server Identification Rule uses Class, Configuration file, and Version as criterion attributes. An Apache Web Server CI was discovered yesterday via Service Mapping. Today the application was updated and discovery re-ran. What will happen?",
         options: [
@@ -3300,7 +3300,7 @@ const quizCategories = {
       },
       {
         id: "id_10",
-        domain: "CSDM",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "A healthcare provider faces a critical incident affecting its patient management system. The provider needs to determine the users and services impacted to mitigate disruption effectively. Which CSDM-related data should they leverage?",
         options: [
@@ -3314,7 +3314,7 @@ const quizCategories = {
       },
       {
         id: "id_11",
-        domain: "Govern",
+        domain: "Insight – Reporting",
         type: "multiple",
         question: "A CMDB Administrator wants to run the 'Services Have Owners Identified' playbook to remediate from the Dashboard. Which remediation plays would be used? (Choose 2)",
         options: [
@@ -3328,7 +3328,7 @@ const quizCategories = {
       },
       {
         id: "id_12",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "What ensures data volume in the CMDB is manageable?",
         options: [
@@ -3341,7 +3341,7 @@ const quizCategories = {
       },
       {
         id: "id_13",
-        domain: "CSDM",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "A Platform Owner is collaborating with stakeholders in the manufacturing industry to align their CIs with production line monitoring systems to the appropriate CSDM domain. Which CSDM 5 domain does the Platform Owner use?",
         options: [
@@ -3356,7 +3356,7 @@ const quizCategories = {
       },
       {
         id: "id_14",
-        domain: "Configuration",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "A customer wants recently imported server records to be automatically reclassified into more specific CMDB classes by ServiceNow Discovery. During the discovery process, if existing Server [cmdb_ci_server] records are reclassified into Linux [cmdb_ci_linux_server] or Windows Server [cmdb_ci_win_server] classes, which reclassification operation occurred?",
         options: [
@@ -3369,7 +3369,7 @@ const quizCategories = {
       },
       {
         id: "id_15",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "A development team is working on a project and an application will be deployed to many servers. There will be security checks because the application will be holding customer personal data (PII and PCI). Where in the CSDM does the development team look to store the information that will be used to satisfy the auditor?",
         options: [
@@ -3382,7 +3382,7 @@ const quizCategories = {
       },
       {
         id: "id_16",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "CMDB class owners are receiving tasks under the 'My Work' tab in the CMDB Workspace. Which CMDB management tool is generating these tasks?",
         options: [
@@ -3395,7 +3395,7 @@ const quizCategories = {
       },
       {
         id: "id_17",
-        domain: "Configuration",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "A Data Center Manager is working with the CMDB CI Class Manager. The company has multiple Application Servers that host one or more applications. Which describes the relationship between Application Server and Application?",
         options: [
@@ -3409,7 +3409,7 @@ const quizCategories = {
       },
       {
         id: "id_18",
-        domain: "Govern",
+        domain: "Govern – Dashboards",
         type: "multiple",
         question: "The Configuration Manager is preparing the justification to utilize the CMDB Data Foundations Dashboard. Which benefits align with the usage? (Choose 2)",
         options: [
@@ -3423,7 +3423,7 @@ const quizCategories = {
       },
       {
         id: "id_19",
-        domain: "Govern",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "A CMDB Administrator wants to improve data quality related to the CSDM. Which action should the Administrator take to meet this goal?",
         options: [
@@ -3436,7 +3436,7 @@ const quizCategories = {
       },
       {
         id: "id_20",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "A CMDB Administrator wants to remove all Linux Servers in the organization that have not been updated in 90 days. Which recommended action does the Administrator take in Data Manager?",
         options: [
@@ -3449,7 +3449,7 @@ const quizCategories = {
       },
       {
         id: "id_21",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "multiple",
         question: "A Change Manager wants to gain value from CSDM. How will the Change Management process benefit from CSDM? (Choose 2)",
         options: [
@@ -3463,7 +3463,7 @@ const quizCategories = {
       },
       {
         id: "id_22",
-        domain: "Ingest",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "A CMDB Administrator wants to understand the benefits of CMDB supporting Incident Management. Which product offers detailed operational-level data on business services and underlying infrastructure to improve incident resolution?",
         options: [
@@ -3482,7 +3482,7 @@ const quizCategories = {
     questions: [
       {
         id: "yt_1",
-        domain: "Configuration",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "A CMDB CI class owner responsible for the Windows servers needs to manage the Windows Server class. Which CI Class Manager feature will help the CI class owner streamline this task?",
         options: [
@@ -3495,7 +3495,7 @@ const quizCategories = {
       },
       {
         id: "yt_2",
-        domain: "Configuration",
+        domain: "CI Classes & Tables",
         type: "single",
         question: "A CMDB administrator is working in the CI Class Manager on the Basic Info tab. How can the class be set as a Principal Class?",
         options: [
@@ -3508,7 +3508,7 @@ const quizCategories = {
       },
       {
         id: "yt_3",
-        domain: "Govern",
+        domain: "Govern – Health",
         type: "single",
         question: "A CMDB administrator is using the Duplicate CI Remediator to address a de-duplication task. On the first tab of the wizard, the Main CI is selected. Which attributes are used to identify the Main CI?",
         options: [
@@ -3522,7 +3522,7 @@ const quizCategories = {
       },
       {
         id: "yt_4",
-        domain: "Ingest",
+        domain: "Ingest – Other Tools",
         type: "single",
         question: "A CMDB administrator has installed a Service Graph Connector (SGC) and then made customizations to the mappings. Which is a consequence of this action?",
         options: [
@@ -3535,7 +3535,7 @@ const quizCategories = {
       },
       {
         id: "yt_5",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "A Configuration Manager needs to enable a CMDB Data Manager policy to remove records from a CI class while retaining the ability to restore them within a specified period. Which policy type should the Configuration Manager create?",
         options: [
@@ -3549,7 +3549,7 @@ const quizCategories = {
       },
       {
         id: "yt_6",
-        domain: "Govern",
+        domain: "Insight – Reporting",
         type: "single",
         question: "A CMDB administrator wants to start utilizing the CMDB Health Dashboard and its KPIs. What does the administrator do to start using the dashboard?",
         options: [
@@ -3563,7 +3563,7 @@ const quizCategories = {
       },
       {
         id: "yt_7",
-        domain: "Govern",
+        domain: "Govern – Dashboards",
         type: "single",
         question: "The CMDB administrator group seeks to filter specific CI classes that display on the CMDB Health Dashboard, excluding items not ready for management. Which feature can the group utilize?",
         options: [
@@ -3577,7 +3577,7 @@ const quizCategories = {
       },
       {
         id: "yt_8",
-        domain: "Ingest",
+        domain: "Ingest – Other Tools",
         type: "single",
         question: "A CMDB administrator needs the fastest time-to-value solution for ingesting Windows computer data from SCCM. Which management tool accomplishes this?",
         options: [
@@ -3591,7 +3591,7 @@ const quizCategories = {
       },
       {
         id: "yt_9",
-        domain: "Ingest",
+        domain: "Govern – Health",
         type: "single",
         question: "A CMDB administrator needs to prevent duplicate CI creation from import sets that load data from vendor shipment files. How can the administrator do this?",
         options: [
@@ -3605,7 +3605,7 @@ const quizCategories = {
       },
       {
         id: "yt_10",
-        domain: "Insight",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "A Configuration Manager working in the CMDB Workspace wants to see how CIs are connected to each other. Which tool can be used?",
         options: [
@@ -3618,7 +3618,7 @@ const quizCategories = {
       },
       {
         id: "yt_11",
-        domain: "Ingest",
+        domain: "Ingest – Other Tools",
         type: "single",
         question: "A Configuration Manager needs to ingest third-party CIs into the CMDB. Which method minimizes the risk of technical debt?",
         options: [
@@ -3632,7 +3632,7 @@ const quizCategories = {
       },
       {
         id: "yt_12",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "Which shows the most complete list of policy types provided by CMDB Data Manager?",
         options: [
@@ -3646,7 +3646,7 @@ const quizCategories = {
       },
       {
         id: "yt_13",
-        domain: "Configuration",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "A CMDB CI class owner has been asked to change the icon for the UNIX Server class. Which CI Class Manager tab can the owner use?",
         options: [
@@ -3660,7 +3660,7 @@ const quizCategories = {
       },
       {
         id: "yt_14",
-        domain: "Govern",
+        domain: "Ingest – Other Tools",
         type: "single",
         question: "A CMDB team has noticed some hardware CIs are missing serial number information. They need a structured approach to identify and address these gaps. Which accomplishes this?",
         options: [
@@ -3673,7 +3673,7 @@ const quizCategories = {
       },
       {
         id: "yt_15",
-        domain: "Configuration",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "A CMDB administrator wants to leverage dynamic reconciliation rules. Which feature must be enabled?",
         options: [
@@ -3687,7 +3687,7 @@ const quizCategories = {
       },
       {
         id: "yt_16",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "Where does a user with the appropriate roles review and manage the generated tasks after configuring CMDB Data Manager policies?",
         options: [
@@ -3701,7 +3701,7 @@ const quizCategories = {
       },
       {
         id: "yt_17",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "A CMDB Configuration Manager intends to implement CMDB Data Manager delete and archive policies for all server records in the New York datacenter. In which lifecycle state would servers be affected by these new policies?",
         options: [
@@ -3715,7 +3715,7 @@ const quizCategories = {
       },
       {
         id: "yt_18",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "How does a CMDB Administrator use the ServiceNow platform to ensure the data quality associated with CIs in the CMDB?",
         options: [
@@ -3729,7 +3729,7 @@ const quizCategories = {
       },
       {
         id: "yt_19",
-        domain: "CSDM",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "A CMDB Administrator is implementing Vulnerability Response or Security Incident Response and needs enough context for customers to estimate risk and set task priorities. Which playbook from the CSDM Data Foundations Dashboard helps?",
         options: [
@@ -3743,7 +3743,7 @@ const quizCategories = {
       },
       {
         id: "yt_20",
-        domain: "Ingest",
+        domain: "Ingest – Other Tools",
         type: "single",
         question: "When integrating data into the CMDB using Import Sets and Transform Maps, which type of script is added to ensure the data is processed through the IRE?",
         options: [
@@ -3757,7 +3757,7 @@ const quizCategories = {
       },
       {
         id: "yt_21",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "A CMDB Administrator has been tasked with gathering information for a presentation to leadership and needs duplicate CI, orphan CI, and stale CI metrics. Which scorecard provides this?",
         options: [
@@ -3770,7 +3770,7 @@ const quizCategories = {
       },
       {
         id: "yt_22",
-        domain: "Configuration",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "A CMDB Administrator wants only the CIs of Principal Classes to appear in CI reference fields, for example from an Incident form. Where does the Administrator designate Principal Classes?",
         options: [
@@ -3784,7 +3784,7 @@ const quizCategories = {
       },
       {
         id: "yt_23",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "A CMDB Administrator would like to minimize stale CIs in the CMDB. Which CMDB Health Dashboard scorecard displays this information?",
         options: [
@@ -3797,7 +3797,7 @@ const quizCategories = {
       },
       {
         id: "yt_24",
-        domain: "Insight",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "A Configuration Manager wants to use the Unified Map. Where would it be accessed?",
         options: [
@@ -3810,7 +3810,7 @@ const quizCategories = {
       },
       {
         id: "yt_25",
-        domain: "Configuration",
+        domain: "CI Classes & Tables",
         type: "single",
         question: "A CMDB Administrator needs to identify which attributes have been created specifically for the Windows Server class. Which tab in the Attributes section is used?",
         options: [
@@ -3824,7 +3824,7 @@ const quizCategories = {
       },
       {
         id: "yt_26",
-        domain: "Ingest",
+        domain: "Insight – Reporting",
         type: "single",
         question: "A CMDB Administrator has installed a Service Graph Connector and customized a Script Transform. What will happen on subsequent upgrades if the default definition of the Script Transform is updated?",
         options: [
@@ -3837,7 +3837,7 @@ const quizCategories = {
       },
       {
         id: "yt_27",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "The CMDB Configuration Manager is using CI Class Manager to manage group ownership of CI classes and needs to leverage that ownership in a CMDB Data Manager policy. Which group reference field should be set?",
         options: [
@@ -3851,7 +3851,7 @@ const quizCategories = {
       },
       {
         id: "yt_28",
-        domain: "Configuration",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "A new custom class is needed to reflect a new application being managed in the CMDB. Which roles are minimally needed to add this custom CI class?",
         options: [
@@ -3865,7 +3865,7 @@ const quizCategories = {
       },
       {
         id: "yt_29",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "Which type of CMDB Data Manager policy creates tasks that allow the assigned individual to update fields on the CI record?",
         options: [
@@ -3879,7 +3879,7 @@ const quizCategories = {
       },
       {
         id: "yt_30",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "What ensures data volume in the CMDB is manageable?",
         options: [
@@ -3897,7 +3897,7 @@ const quizCategories = {
     questions: [
       {
         id: "cg_1",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "multiple",
         question: "ServiceNow Discovery is also known as which of the following? Select three answers.",
         options: [
@@ -3911,7 +3911,7 @@ const quizCategories = {
       },
       {
         id: "cg_2",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "What does ServiceNow Discovery primarily do?",
         options: [
@@ -3925,7 +3925,7 @@ const quizCategories = {
       },
       {
         id: "cg_3",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "multiple",
         question: "What type of data is ServiceNow Discovery responsible for collecting? Select three answers.",
         options: [
@@ -3939,7 +3939,7 @@ const quizCategories = {
       },
       {
         id: "cg_4",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "Which tool provides real-time endpoint discovery instead of scheduled scans?",
         options: [
@@ -3953,7 +3953,7 @@ const quizCategories = {
       },
       {
         id: "cg_5",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "Which phase of discovery identifies live IP-enabled devices?",
         options: [
@@ -3967,7 +3967,7 @@ const quizCategories = {
       },
       {
         id: "cg_6",
-        domain: "Ingest",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "The classification phase is responsible for:",
         options: [
@@ -3981,7 +3981,7 @@ const quizCategories = {
       },
       {
         id: "cg_7",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "multiple",
         question: "The identification phase ensures (select two):",
         options: [
@@ -3995,7 +3995,7 @@ const quizCategories = {
       },
       {
         id: "cg_8",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "multiple",
         question: "The exploration phase is used to collect (select three):",
         options: [
@@ -4009,7 +4009,7 @@ const quizCategories = {
       },
       {
         id: "cg_9",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "multiple",
         question: "Which technologies does the MID Server use for agentless discovery? Select three answers.",
         options: [
@@ -4023,7 +4023,7 @@ const quizCategories = {
       },
       {
         id: "cg_10",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "MID Server's core purpose is to:",
         options: [
@@ -4037,7 +4037,7 @@ const quizCategories = {
       },
       {
         id: "cg_11",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "Which statement about discovery schedules is true?",
         options: [
@@ -4051,7 +4051,7 @@ const quizCategories = {
       },
       {
         id: "cg_12",
-        domain: "Ingest",
+        domain: "Govern – Lifecycle",
         type: "multiple",
         question: "Types of discovery include (select three):",
         options: [
@@ -4065,7 +4065,7 @@ const quizCategories = {
       },
       {
         id: "cg_13",
-        domain: "Ingest",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "Network discovery is used when:",
         options: [
@@ -4079,7 +4079,7 @@ const quizCategories = {
       },
       {
         id: "cg_14",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "Cloud discovery is designed to detect:",
         options: [
@@ -4093,7 +4093,7 @@ const quizCategories = {
       },
       {
         id: "cg_15",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "Serverless discovery relies on:",
         options: [
@@ -4107,7 +4107,7 @@ const quizCategories = {
       },
       {
         id: "cg_16",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "multiple",
         question: "Why limit discovery data during early implementation? Select three answers.",
         options: [
@@ -4121,7 +4121,7 @@ const quizCategories = {
       },
       {
         id: "cg_17",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "What is the recommended maximum subnet size for discovery schedules?",
         options: [
@@ -4135,7 +4135,7 @@ const quizCategories = {
       },
       {
         id: "cg_18",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "multiple",
         question: "Discovery ranges help administrators (select two):",
         options: [
@@ -4149,7 +4149,7 @@ const quizCategories = {
       },
       {
         id: "cg_19",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "The Discovery Configuration console allows admins to:",
         options: [
@@ -4163,7 +4163,7 @@ const quizCategories = {
       },
       {
         id: "cg_20",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "multiple",
         question: "Discoverable data includes (select three):",
         options: [
@@ -4177,7 +4177,7 @@ const quizCategories = {
       },
       {
         id: "cg_21",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "multiple",
         question: "Non-discoverable data includes (select three):",
         options: [
@@ -4191,7 +4191,7 @@ const quizCategories = {
       },
       {
         id: "cg_22",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "When a previously non-discovered CI is discovered, its discovery source updates to:",
         options: [
@@ -4205,7 +4205,7 @@ const quizCategories = {
       },
       {
         id: "cg_23",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "multiple",
         question: "Which ingestion method requires a paid ITOM Visibility license? Select two answers.",
         options: [
@@ -4219,7 +4219,7 @@ const quizCategories = {
       },
       {
         id: "cg_24",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "ACC requires:",
         options: [
@@ -4233,7 +4233,7 @@ const quizCategories = {
       },
       {
         id: "cg_25",
-        domain: "Ingest",
+        domain: "Govern – Health",
         type: "multiple",
         question: "Service Graph Connectors help organizations (select two):",
         options: [
@@ -4247,7 +4247,7 @@ const quizCategories = {
       },
       {
         id: "cg_26",
-        domain: "Ingest",
+        domain: "Ingest – Other Tools",
         type: "multiple",
         question: "IntegrationHub ETL supports (select three):",
         options: [
@@ -4261,7 +4261,7 @@ const quizCategories = {
       },
       {
         id: "cg_27",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "Which ingestion method does not use IRE by default?",
         options: [
@@ -4275,7 +4275,7 @@ const quizCategories = {
       },
       {
         id: "cg_28",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "When using Transform Maps to force IRE processing, admins must:",
         options: [
@@ -4289,7 +4289,7 @@ const quizCategories = {
       },
       {
         id: "cg_29",
-        domain: "Configuration",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "Dynamic reconciliation rules leverage:",
         options: [
@@ -4303,7 +4303,7 @@ const quizCategories = {
       },
       {
         id: "cg_30",
-        domain: "Configuration",
+        domain: "Govern – Health",
         type: "multiple",
         question: "Which dynamic reconciliation advantage is correct? Select two answers.",
         options: [
@@ -4317,7 +4317,7 @@ const quizCategories = {
       },
       {
         id: "cg_31",
-        domain: "Ingest",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "Which ServiceNow capability builds an application-centric view of infrastructure and its dependencies?",
         options: [
@@ -4331,7 +4331,7 @@ const quizCategories = {
       },
       {
         id: "cg_32",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "Which Service Mapping pattern type is recommended for traditional on-premise, multi-tier applications where you know the entry point?",
         options: [
@@ -4345,7 +4345,7 @@ const quizCategories = {
       },
       {
         id: "cg_33",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "Which Service Mapping pattern type is used when cloud tags provide the starting point for mapping?",
         options: [
@@ -4359,7 +4359,7 @@ const quizCategories = {
       },
       {
         id: "cg_34",
-        domain: "Ingest",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "What is the primary outcome of Service Mapping?",
         options: [
@@ -4373,7 +4373,7 @@ const quizCategories = {
       },
       {
         id: "cg_35",
-        domain: "Ingest",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "Which ServiceNow product focuses on importing and normalizing complex external data sources at scale?",
         options: [
@@ -4387,7 +4387,7 @@ const quizCategories = {
       },
       {
         id: "cg_36",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "multiple",
         question: "IntegrationHub ETL provides which capabilities? Select three answers.",
         options: [
@@ -4401,7 +4401,7 @@ const quizCategories = {
       },
       {
         id: "cg_37",
-        domain: "Ingest",
+        domain: "Ingest – Other Tools",
         type: "multiple",
         question: "Which of the following are recommended IntegrationHub ETL use cases? Select two answers.",
         options: [
@@ -4415,7 +4415,7 @@ const quizCategories = {
       },
       {
         id: "cg_38",
-        domain: "Ingest",
+        domain: "Ingest – Other Tools",
         type: "single",
         question: "Which statement about Service Graph Connectors (SGCs) is true?",
         options: [
@@ -4429,7 +4429,7 @@ const quizCategories = {
       },
       {
         id: "cg_39",
-        domain: "Ingest",
+        domain: "Ingest – Other Tools",
         type: "single",
         question: "What happens if you customize a Service Graph Connector's mapping and the connector is upgraded later?",
         options: [
@@ -4443,7 +4443,7 @@ const quizCategories = {
       },
       {
         id: "cg_40",
-        domain: "Ingest",
+        domain: "Ingest – Other Tools",
         type: "single",
         question: "Which two technologies are typical integration targets for Service Graph Connectors?",
         options: [
@@ -4457,7 +4457,7 @@ const quizCategories = {
       },
       {
         id: "cg_41",
-        domain: "Ingest",
+        domain: "Govern – Health",
         type: "multiple",
         question: "Which ingestion methods can use IRE for identification and reconciliation? Select three answers.",
         options: [
@@ -4471,7 +4471,7 @@ const quizCategories = {
       },
       {
         id: "cg_42",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "Which ingestion method historically did not use IRE by default but can be configured to do so?",
         options: [
@@ -4485,7 +4485,7 @@ const quizCategories = {
       },
       {
         id: "cg_43",
-        domain: "Ingest",
+        domain: "Govern – Health",
         type: "single",
         question: "To have Transform Map imports invoke IRE, what is the recommended approach?",
         options: [
@@ -4499,7 +4499,7 @@ const quizCategories = {
       },
       {
         id: "cg_44",
-        domain: "Configuration",
+        domain: "Govern – Health",
         type: "single",
         question: "Which is a key reason to enable dynamic reconciliation rules?",
         options: [
@@ -4513,7 +4513,7 @@ const quizCategories = {
       },
       {
         id: "cg_45",
-        domain: "Configuration",
+        domain: "Govern – Health",
         type: "multiple",
         question: "Dynamic reconciliation rules can use which merge strategies? Select two answers.",
         options: [
@@ -4527,7 +4527,7 @@ const quizCategories = {
       },
       {
         id: "cg_46",
-        domain: "Configuration",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "In a Multisource CMDB, different discovery sources contributing to the same attribute are tracked as:",
         options: [
@@ -4541,7 +4541,7 @@ const quizCategories = {
       },
       {
         id: "cg_47",
-        domain: "Configuration",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "Which combination best allows you to understand 'who wrote what' to a CI attribute?",
         options: [
@@ -4555,7 +4555,7 @@ const quizCategories = {
       },
       {
         id: "cg_48",
-        domain: "Ingest",
+        domain: "Govern – Health",
         type: "multiple",
         question: "Why is it important to plan ingestion strategy early in a CMDB program? Select two answers.",
         options: [
@@ -4569,7 +4569,7 @@ const quizCategories = {
       },
       {
         id: "cg_49",
-        domain: "Ingest",
+        domain: "Govern – Dashboards",
         type: "multiple",
         question: "Which tools are primarily associated with the Ingest pillar of the Data Foundations? Select three answers.",
         options: [
@@ -4583,7 +4583,7 @@ const quizCategories = {
       },
       {
         id: "cg_50",
-        domain: "Ingest",
+        domain: "Govern – Health",
         type: "single",
         question: "Which combination best supports high-quality ingestion into a governed CMDB?",
         options: [
@@ -4597,7 +4597,7 @@ const quizCategories = {
       },
       {
         id: "cg_51",
-        domain: "Configuration",
+        domain: "Govern – Lifecycle",
         type: "multiple",
         question: "Which pillars are supported by CMDB Workspace? Select three answers.",
         options: [
@@ -4611,7 +4611,7 @@ const quizCategories = {
       },
       {
         id: "cg_52",
-        domain: "Configuration",
+        domain: "Govern – Health",
         type: "single",
         question: "What is the main benefit of CMDB Workspace?",
         options: [
@@ -4625,7 +4625,7 @@ const quizCategories = {
       },
       {
         id: "cg_53",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "multiple",
         question: "ServiceNow Discovery is also known as (select two):",
         options: [
@@ -4639,7 +4639,7 @@ const quizCategories = {
       },
       {
         id: "cg_54",
-        domain: "Ingest",
+        domain: "Govern – Dashboards",
         type: "multiple",
         question: "Which tools require a paid license? Select three answers.",
         options: [
@@ -4654,7 +4654,7 @@ const quizCategories = {
       },
       {
         id: "cg_55",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "Which tool collects software utilization data?",
         options: [
@@ -4668,7 +4668,7 @@ const quizCategories = {
       },
       {
         id: "cg_56",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "Which is the oldest data import method in ServiceNow?",
         options: [
@@ -4682,7 +4682,7 @@ const quizCategories = {
       },
       {
         id: "cg_57",
-        domain: "Ingest",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "What risk occurs when using Import Sets without IRE?",
         options: [
@@ -4696,7 +4696,7 @@ const quizCategories = {
       },
       {
         id: "cg_58",
-        domain: "Ingest",
+        domain: "Ingest – Discovery",
         type: "multiple",
         question: "Service Mapping uses which discovery patterns? Select two answers.",
         options: [
@@ -4710,7 +4710,7 @@ const quizCategories = {
       },
       {
         id: "cg_59",
-        domain: "Govern",
+        domain: "Govern – Dashboards",
         type: "multiple",
         question: "CMDB Health Dashboard scorecards include (select three):",
         options: [
@@ -4724,7 +4724,7 @@ const quizCategories = {
       },
       {
         id: "cg_60",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "multiple",
         question: "CMDB Data Manager supports which features? Select three answers.",
         options: [
@@ -4738,7 +4738,7 @@ const quizCategories = {
       },
       {
         id: "cg_61",
-        domain: "Govern",
+        domain: "Govern – Health",
         type: "multiple",
         question: "Duplicate CI Remediation wizard can do which of the following? Select two answers.",
         options: [
@@ -4752,7 +4752,7 @@ const quizCategories = {
       },
       {
         id: "cg_62",
-        domain: "Govern",
+        domain: "Govern – Health",
         type: "multiple",
         question: "De-duplication templates provide what benefits? Select two answers.",
         options: [
@@ -4766,7 +4766,7 @@ const quizCategories = {
       },
       {
         id: "cg_63",
-        domain: "Insight",
+        domain: "Insight – Reporting",
         type: "multiple",
         question: "CMDB Query Builder allows users to (select two):",
         options: [
@@ -4780,7 +4780,7 @@ const quizCategories = {
       },
       {
         id: "cg_64",
-        domain: "Insight",
+        domain: "CSDM – Relationships",
         type: "multiple",
         question: "Unified Map is mainly used for (select two):",
         options: [
@@ -4794,7 +4794,7 @@ const quizCategories = {
       },
       {
         id: "cg_65",
-        domain: "Insight",
+        domain: "Govern – Lifecycle",
         type: "multiple",
         question: "Intelligent Search provides which capabilities? Select two answers.",
         options: [
@@ -4808,7 +4808,7 @@ const quizCategories = {
       },
       {
         id: "cg_66",
-        domain: "Configuration",
+        domain: "Insight – Reporting",
         type: "single",
         question: "What is the main purpose of CI Class Manager?",
         options: [
@@ -4822,7 +4822,7 @@ const quizCategories = {
       },
       {
         id: "cg_67",
-        domain: "Configuration",
+        domain: "CI Classes & Tables",
         type: "single",
         question: "CI Class Manager displays the class hierarchy in which format?",
         options: [
@@ -4836,7 +4836,7 @@ const quizCategories = {
       },
       {
         id: "cg_68",
-        domain: "Configuration",
+        domain: "Govern – Health",
         type: "multiple",
         question: "Which can be configured in CI Class Manager class settings? Select three answers.",
         options: [
@@ -4850,7 +4850,7 @@ const quizCategories = {
       },
       {
         id: "cg_69",
-        domain: "Configuration",
+        domain: "Govern – Health",
         type: "single",
         question: "Which feature helps ensure accuracy of CMDB data?",
         options: [
@@ -4864,7 +4864,7 @@ const quizCategories = {
       },
       {
         id: "cg_70",
-        domain: "Configuration",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "Which tab allows marking a class as a Principal Class?",
         options: [
@@ -4878,7 +4878,7 @@ const quizCategories = {
       },
       {
         id: "cg_71",
-        domain: "Configuration",
+        domain: "CI Classes & Tables",
         type: "single",
         question: "What does the Principal Class flag do?",
         options: [
@@ -4892,7 +4892,7 @@ const quizCategories = {
       },
       {
         id: "cg_72",
-        domain: "Configuration",
+        domain: "Ingest – Discovery",
         type: "multiple",
         question: "Which can be configured in the Basic Info tab? Select three answers.",
         options: [
@@ -4906,7 +4906,7 @@ const quizCategories = {
       },
       {
         id: "cg_73",
-        domain: "Configuration",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "What is the Extensible flag used for?",
         options: [
@@ -4920,7 +4920,7 @@ const quizCategories = {
       },
       {
         id: "cg_74",
-        domain: "Configuration",
+        domain: "CI Classes & Tables",
         type: "multiple",
         question: "Who can create new CI classes? Select two answers.",
         options: [
@@ -4934,7 +4934,7 @@ const quizCategories = {
       },
       {
         id: "cg_75",
-        domain: "Configuration",
+        domain: "Govern – Health",
         type: "single",
         question: "What should be done before creating a new CI class?",
         options: [
@@ -4948,7 +4948,7 @@ const quizCategories = {
       },
       {
         id: "cg_76",
-        domain: "Configuration",
+        domain: "Govern – Health",
         type: "multiple",
         question: "Why should new class creation be avoided unless necessary? Select two answers.",
         options: [
@@ -4962,7 +4962,7 @@ const quizCategories = {
       },
       {
         id: "cg_77",
-        domain: "Configuration",
+        domain: "CI Classes & Tables",
         type: "multiple",
         question: "Recommended approach when eliminating custom class technical debt? Select two answers.",
         options: [
@@ -4976,7 +4976,7 @@ const quizCategories = {
       },
       {
         id: "cg_78",
-        domain: "Configuration",
+        domain: "Govern – Lifecycle",
         type: "multiple",
         question: "What can be managed under the Attributes tab? Select two answers.",
         options: [
@@ -4990,7 +4990,7 @@ const quizCategories = {
       },
       {
         id: "cg_79",
-        domain: "Configuration",
+        domain: "Insight – Reporting",
         type: "single",
         question: "Identification rules help in:",
         options: [
@@ -5004,7 +5004,7 @@ const quizCategories = {
       },
       {
         id: "cg_80",
-        domain: "Configuration",
+        domain: "CMDB Architecture",
         type: "multiple",
         question: "Which attributes might appear in an identification rule? Select two answers.",
         options: [
@@ -5018,7 +5018,7 @@ const quizCategories = {
       },
       {
         id: "cg_81",
-        domain: "Configuration",
+        domain: "CSDM – Relationships",
         type: "multiple",
         question: "Dependent relationships allow you to (select two):",
         options: [
@@ -5032,7 +5032,7 @@ const quizCategories = {
       },
       {
         id: "cg_82",
-        domain: "Configuration",
+        domain: "Govern – Health",
         type: "multiple",
         question: "Reconciliation rules determine (select two):",
         options: [
@@ -5046,7 +5046,7 @@ const quizCategories = {
       },
       {
         id: "cg_83",
-        domain: "Configuration",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "What do Data Refresh rules control?",
         options: [
@@ -5060,7 +5060,7 @@ const quizCategories = {
       },
       {
         id: "cg_84",
-        domain: "Configuration",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "Suggested Relationships provide:",
         options: [
@@ -5074,7 +5074,7 @@ const quizCategories = {
       },
       {
         id: "cg_85",
-        domain: "Configuration",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "Which of the following is a valid Suggested Relationship?",
         options: [
@@ -5088,7 +5088,7 @@ const quizCategories = {
       },
       {
         id: "cg_86",
-        domain: "Configuration",
+        domain: "CSDM – Relationships",
         type: "multiple",
         question: "The 'All Relationship Rules' tab allows filtering by (select two):",
         options: [
@@ -5102,7 +5102,7 @@ const quizCategories = {
       },
       {
         id: "cg_87",
-        domain: "Govern",
+        domain: "Govern – Health",
         type: "single",
         question: "What does the Health tab help maintain?",
         options: [
@@ -5116,7 +5116,7 @@ const quizCategories = {
       },
       {
         id: "cg_88",
-        domain: "Configuration",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "What does the CI List tab show?",
         options: [
@@ -5130,7 +5130,7 @@ const quizCategories = {
       },
       {
         id: "cg_89",
-        domain: "Configuration",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "Pinned Classes are used to:",
         options: [
@@ -5144,7 +5144,7 @@ const quizCategories = {
       },
       {
         id: "cg_90",
-        domain: "Configuration",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "What is the traditional non-Class Manager method to configure CMDB items?",
         options: [
@@ -5158,7 +5158,7 @@ const quizCategories = {
       },
       {
         id: "cg_91",
-        domain: "Insight",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "Which CMDB tool helps visualize CI dependencies and assess impact of outages?",
         options: [
@@ -5172,7 +5172,7 @@ const quizCategories = {
       },
       {
         id: "cg_92",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "Which CMDB Workspace tab focuses on tasks and actions that a CI owner or admin needs to perform?",
         options: [
@@ -5186,7 +5186,7 @@ const quizCategories = {
       },
       {
         id: "cg_93",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "Which CMDB feature uses 'Important Actions' tiles to surface key issues for configuration managers?",
         options: [
@@ -5200,7 +5200,7 @@ const quizCategories = {
       },
       {
         id: "cg_94",
-        domain: "Govern",
+        domain: "Insight – Reporting",
         type: "single",
         question: "Which CMDB Health sub-metric belongs under the Compliance KPI?",
         options: [
@@ -5214,7 +5214,7 @@ const quizCategories = {
       },
       {
         id: "cg_95",
-        domain: "Govern",
+        domain: "Insight – Reporting",
         type: "single",
         question: "Which CMDB Health sub-metric belongs under the Completeness KPI?",
         options: [
@@ -5228,7 +5228,7 @@ const quizCategories = {
       },
       {
         id: "cg_96",
-        domain: "Govern",
+        domain: "Insight – Reporting",
         type: "single",
         question: "Which CMDB Health sub-metric belongs under the Correctness KPI?",
         options: [
@@ -5242,7 +5242,7 @@ const quizCategories = {
       },
       {
         id: "cg_97",
-        domain: "Govern",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "Which feature allows you to scope CMDB Health scores by a specific group of CIs, such as 'Windows Servers in EMEA'?",
         options: [
@@ -5256,7 +5256,7 @@ const quizCategories = {
       },
       {
         id: "cg_98",
-        domain: "CSDM",
+        domain: "CSDM – Domains & Objects",
         type: "single",
         question: "A governance team wants to move from legacy status fields to CSDM lifecycle stages and statuses. What should they configure?",
         options: [
@@ -5270,7 +5270,7 @@ const quizCategories = {
       },
       {
         id: "cg_99",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "Which CMDB Data Manager policy type is best to periodically verify key data on active servers?",
         options: [
@@ -5284,7 +5284,7 @@ const quizCategories = {
       },
       {
         id: "cg_100",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "Which policy type in CMDB Data Manager can be used to 'soft remove' CIs while allowing later restoration?",
         options: [
@@ -5298,7 +5298,7 @@ const quizCategories = {
       },
       {
         id: "cg_101",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "Which CMDB Data Manager policy type is typically configured for active CIs to validate specific conditions are true?",
         options: [
@@ -5312,7 +5312,7 @@ const quizCategories = {
       },
       {
         id: "cg_102",
-        domain: "Configuration",
+        domain: "CI Classes & Tables",
         type: "single",
         question: "In CI Class Manager, where can you see all CIs that belong to a given class and quickly navigate to them?",
         options: [
@@ -5326,7 +5326,7 @@ const quizCategories = {
       },
       {
         id: "cg_103",
-        domain: "Configuration",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "Which CI Class Manager feature helps a CI Class Owner focus on classes they own most often?",
         options: [
@@ -5340,7 +5340,7 @@ const quizCategories = {
       },
       {
         id: "cg_104",
-        domain: "Configuration",
+        domain: "CSDM – Relationships",
         type: "single",
         question: "Which feature is used to define default relationship suggestions between classes such as 'Application runs on Server'?",
         options: [
@@ -5354,7 +5354,7 @@ const quizCategories = {
       },
       {
         id: "cg_105",
-        domain: "Configuration",
+        domain: "Ingest – Discovery",
         type: "single",
         question: "What is the impact of marking a class as 'not discoverable'?",
         options: [
@@ -5368,7 +5368,7 @@ const quizCategories = {
       },
       {
         id: "cg_106",
-        domain: "Configuration",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "Where can you configure whether a given class should appear as a Principal Class?",
         options: [
@@ -5382,7 +5382,7 @@ const quizCategories = {
       },
       {
         id: "cg_107",
-        domain: "Configuration",
+        domain: "Govern – Lifecycle",
         type: "multiple",
         question: "Which two roles are typically involved when changing CI class ownership and group mappings?",
         options: [
@@ -5396,7 +5396,7 @@ const quizCategories = {
       },
       {
         id: "cg_108",
-        domain: "Govern",
+        domain: "Govern – Dashboards",
         type: "single",
         question: "Which combination is best practice for resolving duplicate CIs?",
         options: [
@@ -5410,7 +5410,7 @@ const quizCategories = {
       },
       {
         id: "cg_109",
-        domain: "Govern",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "Which CMDB tool is recommended for bulk resolution of many similar duplicate CIs based on pre-defined logic?",
         options: [
@@ -5424,7 +5424,7 @@ const quizCategories = {
       },
       {
         id: "cg_110",
-        domain: "Insight",
+        domain: "Govern – Lifecycle",
         type: "single",
         question: "Which CMDB Workspace feature allows natural language-style filtering like 'Show all Linux servers in Toronto'?",
         options: [

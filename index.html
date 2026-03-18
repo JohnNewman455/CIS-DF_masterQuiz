@@ -1073,6 +1073,143 @@
             display: block;
         }
 
+        .submit-btn-area {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .submit-quiz-btn {
+            font-family: var(--font);
+            padding: 10px 28px;
+            border: none;
+            border-radius: var(--radius);
+            font-size: .86em;
+            font-weight: 700;
+            cursor: pointer;
+            background: linear-gradient(135deg, var(--green), #16a34a);
+            color: #fff;
+            transition: all .2s;
+            box-shadow: 0 3px 12px rgba(34, 197, 94, .25);
+        }
+
+        .submit-quiz-btn:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 5px 18px rgba(34, 197, 94, .35);
+        }
+
+        .submit-quiz-btn:disabled {
+            opacity: .4;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+
+        /* Unanswered toast */
+        .unanswered-toast {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--surface);
+            border: 1px solid var(--red-border);
+            border-radius: 12px;
+            padding: 16px 24px;
+            max-width: 500px;
+            width: 90%;
+            z-index: 2000;
+            box-shadow: 0 10px 40px rgba(0,0,0,.5);
+            animation: slideUp .3s ease;
+        }
+
+        .unanswered-toast h4 {
+            font-size: .9em;
+            color: var(--red);
+            margin-bottom: 8px;
+        }
+
+        .unanswered-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 4px;
+            margin-bottom: 10px;
+        }
+
+        .unanswered-chip {
+            font-size: .72em;
+            font-weight: 700;
+            padding: 3px 8px;
+            border-radius: 4px;
+            background: var(--red-bg);
+            color: var(--red);
+            cursor: pointer;
+            transition: background .15s;
+        }
+
+        .unanswered-chip:hover {
+            background: var(--red-border);
+        }
+
+        @keyframes slideUp {
+            from { transform: translate(-50%, 30px); opacity: 0; }
+            to { transform: translate(-50%, 0); opacity: 1; }
+        }
+
+        /* Result card improvements */
+        .result-card.unanswered {
+            border-left: 4px solid var(--yellow);
+        }
+
+        .result-status.unanswered {
+            background: var(--yellow-bg);
+            color: var(--yellow);
+        }
+
+        .result-opt.unanswered-correct {
+            background: var(--yellow-bg);
+            color: var(--yellow);
+        }
+
+        /* PDF download button */
+        .btn-download {
+            font-family: var(--font);
+            padding: 10px 24px;
+            border: 1.5px solid var(--accent);
+            border-radius: var(--radius);
+            font-size: 0.9em;
+            font-weight: 700;
+            cursor: pointer;
+            background: transparent;
+            color: var(--accent);
+            transition: all .2s;
+        }
+
+        .btn-download:hover {
+            background: var(--accent-glow);
+            transform: translateY(-2px);
+        }
+
+        /* Print styles for PDF */
+        @media print {
+            body { background: #fff !important; color: #000 !important; }
+            .header, .controls, .progress-area, .timer-bar, .bottom-section, .footer,
+            .quiz-wrap, .results-footer, .unanswered-toast, .modal-bg { display: none !important; }
+            .results-view { display: block !important; }
+            .results-view.active { display: block !important; }
+            .result-card { break-inside: avoid; border: 1px solid #ddd !important; margin-bottom: 12px; }
+            .result-card.correct { border-left: 4px solid #22c55e !important; }
+            .result-card.wrong { border-left: 4px solid #ef4444 !important; }
+            .result-card.unanswered { border-left: 4px solid #f59e0b !important; }
+            .results-header { border-bottom: 2px solid #ddd; }
+            .results-header h2 { color: #333 !important; }
+            .results-score { color: #333 !important; }
+            .result-opt.correct-ans { background: #e8f5e9 !important; color: #2e7d32 !important; }
+            .result-opt.wrong-ans { background: #ffebee !important; color: #c62828 !important; }
+            .result-explanation { border-left: 3px solid #7c5cfc !important; background: #f3f0ff !important; }
+            * { color-adjust: exact; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        }
+
         .quiz-view.hidden {
             display: none;
         }
@@ -1311,6 +1448,231 @@
                 flex-wrap: wrap
             }
         }
+
+        /* BOOKMARK/FLAG */
+        .flag-btn {
+            background: none;
+            border: none;
+            font-size: 1.1em;
+            cursor: pointer;
+            opacity: .4;
+            transition: all .15s;
+            padding: 2px 4px;
+        }
+        .flag-btn:hover { opacity: .8; }
+        .flag-btn.flagged { opacity: 1; }
+
+        /* SCORE HISTORY */
+        .score-history {
+            font-size: .68em;
+            color: var(--muted);
+            padding: 2px 0;
+        }
+        .score-trend { font-weight: 700; }
+        .score-trend.up { color: var(--green); }
+        .score-trend.down { color: var(--red); }
+
+        /* EXPLANATION TOGGLE */
+        .hint-btn {
+            font-family: var(--font);
+            font-size: .72em;
+            font-weight: 700;
+            padding: 5px 12px;
+            border: 1px solid var(--yellow);
+            border-radius: 6px;
+            background: var(--yellow-bg);
+            color: var(--yellow);
+            cursor: pointer;
+            margin-top: 8px;
+            transition: all .15s;
+        }
+        .hint-btn:hover {
+            background: rgba(245,158,11,.2);
+        }
+        .hint-box {
+            margin-top: 8px;
+            padding: 10px 14px;
+            border-radius: var(--radius);
+            background: var(--yellow-bg);
+            border-left: 3px solid var(--yellow);
+            font-size: .82em;
+            line-height: 1.6;
+            color: var(--text);
+        }
+
+        /* EXAM MODE BUTTON */
+        .exam-mode-btn {
+            font-family: var(--font);
+            font-size: .72em;
+            font-weight: 700;
+            padding: 5px 12px;
+            border: 1px solid var(--accent);
+            border-radius: 6px;
+            background: var(--accent-glow);
+            color: var(--accent);
+            cursor: pointer;
+            transition: all .15s;
+        }
+        .exam-mode-btn:hover {
+            background: var(--accent-soft);
+            border-color: var(--accent2);
+        }
+
+        /* SKILLCERT-STYLE REPORT - flat, clean, no accordions */
+        .report-wrap {
+            max-width: 960px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        .report-summary {
+            text-align: center;
+            padding: 24px 20px;
+            border-bottom: 2px solid var(--border);
+            margin-bottom: 20px;
+        }
+        .report-summary h2 {
+            font-size: 1.3em;
+            margin-bottom: 6px;
+            color: var(--accent);
+        }
+        .report-big-score {
+            font-size: 2em;
+            font-weight: 800;
+            margin: 10px 0;
+        }
+        .report-big-score.pass { color: var(--green); }
+        .report-big-score.fail { color: var(--red); }
+        .report-stats {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            flex-wrap: wrap;
+            font-size: .88em;
+            color: var(--muted);
+            margin-top: 8px;
+        }
+        .report-item {
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 16px 18px;
+            margin-bottom: 10px;
+            page-break-inside: avoid;
+        }
+        .report-item.correct-item {
+            border-left: 4px solid var(--green);
+        }
+        .report-item.wrong-item {
+            border-left: 4px solid var(--red);
+        }
+        .report-item.unanswered-item {
+            border-left: 4px solid var(--yellow);
+        }
+        .report-q-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 6px;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+        .report-q-num {
+            font-size: .72em;
+            font-weight: 700;
+            color: var(--muted);
+            text-transform: uppercase;
+        }
+        .report-verdict {
+            font-size: .72em;
+            font-weight: 800;
+            padding: 3px 10px;
+            border-radius: 4px;
+        }
+        .report-verdict.correct { background: var(--green-bg); color: var(--green); }
+        .report-verdict.wrong { background: var(--red-bg); color: var(--red); }
+        .report-verdict.unanswered { background: var(--yellow-bg); color: var(--yellow); }
+        .report-q-text {
+            font-size: .92em;
+            font-weight: 600;
+            line-height: 1.55;
+            margin-bottom: 10px;
+        }
+        .report-opt {
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+            padding: 7px 10px;
+            margin-bottom: 3px;
+            border-radius: 6px;
+            font-size: .84em;
+            line-height: 1.4;
+        }
+        .report-opt.your-wrong {
+            background: var(--red-bg);
+            color: var(--red);
+        }
+        .report-opt.is-correct {
+            background: var(--green-bg);
+            color: var(--green);
+        }
+        .report-opt.your-correct {
+            background: var(--green-bg);
+            color: var(--green);
+        }
+        .report-opt-icon {
+            font-weight: 800;
+            min-width: 16px;
+            flex-shrink: 0;
+        }
+        .report-explain {
+            margin-top: 10px;
+            padding: 10px 14px;
+            background: var(--surface);
+            border-left: 3px solid var(--accent);
+            border-radius: 6px;
+            font-size: .82em;
+            line-height: 1.65;
+        }
+        .report-explain strong {
+            display: block;
+            margin-bottom: 4px;
+            font-size: .95em;
+        }
+        .report-correct-box {
+            margin-top: 8px;
+            padding: 7px 10px;
+            background: var(--green-bg);
+            border-radius: 6px;
+            font-size: .82em;
+            font-weight: 600;
+            color: var(--green);
+        }
+        .report-actions {
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            padding: 20px;
+            flex-wrap: wrap;
+        }
+
+        /* Print/PDF improvements */
+        @media print {
+            body { background: #fff !important; color: #222 !important; font-size: 11pt; }
+            .header, .controls, .progress-area, .timer-bar, .bottom-section, .footer,
+            .quiz-wrap, .report-actions, .unanswered-toast, .modal-bg { display: none !important; }
+            .results-view { display: block !important; }
+            .results-view.active { display: block !important; }
+            .report-item { break-inside: avoid; border: 1px solid #ccc !important; margin-bottom: 10px; }
+            .report-item.correct-item { border-left: 4px solid #22c55e !important; }
+            .report-item.wrong-item { border-left: 4px solid #ef4444 !important; }
+            .report-item.unanswered-item { border-left: 4px solid #f59e0b !important; }
+            .report-summary { border-bottom: 2px solid #ccc; }
+            .report-opt.your-wrong { background: #ffebee !important; color: #c62828 !important; }
+            .report-opt.is-correct, .report-opt.your-correct { background: #e8f5e9 !important; color: #2e7d32 !important; }
+            .report-explain { border-left: 3px solid #7c5cfc !important; background: #f5f3ff !important; }
+            .report-correct-box { background: #e8f5e9 !important; color: #2e7d32 !important; }
+            * { color-adjust: exact; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+        }
     </style>
 </head>
 
@@ -1326,6 +1688,8 @@
             <div class="header-actions">
                 <button class="icon-btn" onclick="showWeakModal()" title="Performance Analysis">📊</button>
                 <button class="icon-btn" id="timer-toggle" onclick="toggleTimerBar()" title="Toggle Timer">⏱</button>
+                <button class="icon-btn" onclick="startExamMode()" title="Timed Exam (75Q/90min)">🎯</button>
+                <button class="icon-btn" onclick="showFlaggedQuestions()" title="Review Flagged Questions">🔖</button>
                 <button class="icon-btn" onclick="retakeCategory()" title="Retake Category">🔄</button>
             </div>
         </div>
@@ -1378,26 +1742,27 @@
         </div>
     </div>
 
-    <!-- RESULTS PAGE -->
+    <!-- RESULTS PAGE (SkillCertPro Style) -->
     <div class="results-view" id="results-view">
-        <div class="top" style="max-width: 960px; margin: 0 auto;">
-            <div class="results-header">
-                <h2>Quiz Complete! 🎉</h2>
-                <div class="results-score" id="results-score-display">0 / 0</div>
-                <div class="results-meta">
-                    <div>✅ Correct: <strong id="results-correct">0</strong></div>
-                    <div>❌ Incorrect: <strong id="results-wrong">0</strong></div>
-                    <div>📊 Score: <strong id="results-pct">0%</strong></div>
+        <div class="report-wrap">
+            <div class="report-summary">
+                <h2 id="report-title">📋 Quiz Report</h2>
+                <div id="report-cat-name" style="font-size:.88em;color:var(--muted);margin-bottom:6px"></div>
+                <div class="report-big-score" id="report-score">0 / 0</div>
+                <div class="report-stats">
+                    <span>✅ Correct: <strong id="rpt-correct">0</strong></span>
+                    <span>❌ Wrong: <strong id="rpt-wrong">0</strong></span>
+                    <span>⚠️ Skipped: <strong id="rpt-skipped">0</strong></span>
+                    <span>📊 Score: <strong id="rpt-pct">0%</strong></span>
                 </div>
+                <div id="rpt-pass-fail" style="font-size:1em;font-weight:700;margin-top:8px"></div>
             </div>
-
-            <div style="max-width: 960px; margin: 0 auto; padding: 0 20px;">
-                <div id="results-list"></div>
-
-                <div class="results-footer">
-                    <button class="btn-primary" onclick="retakeQuiz()">🔄 Retake Quiz</button>
-                    <button class="btn-primary" onclick="backToQuiz()">← Back to Quiz</button>
-                </div>
+            <div id="report-questions"></div>
+            <div class="report-actions">
+                <button class="btn-download" onclick="downloadPDF()">📥 Download PDF</button>
+                <button class="btn-primary" onclick="retryMissedFromReport()">🔄 Retry Missed Only</button>
+                <button class="btn-primary" onclick="retakeQuiz()">↩ Retake All</button>
+                <button class="btn-primary" onclick="backToQuiz()">← Back</button>
             </div>
         </div>
     </div>
@@ -1406,17 +1771,23 @@
         <div class="q-card" id="q-card">
             <div class="q-header">
                 <span class="q-num" id="q-num">Q1</span>
-                <span class="q-domain" id="q-domain">Domain</span>
+                <span style="display:flex;gap:6px;align-items:center">
+                    <button class="flag-btn" id="flag-btn" onclick="toggleFlag()" title="Bookmark this question">🏳️</button>
+                    <span class="q-domain" id="q-domain">Domain</span>
+                </span>
             </div>
             <div class="q-text" id="q-text">Loading...</div>
             <div class="multi-tag hidden" id="multi-tag">Select multiple</div>
             <div class="opts" id="opts"></div>
+            <div id="hint-area"></div>
             <div id="exp-area"></div>
         </div>
         <div class="nav-row">
             <button class="nav-btn" id="prev-btn" onclick="prev()">← Prev</button>
-            <button class="check-btn" id="check-btn" onclick="checkAnswer()">Check Answer</button>
-            <button class="check-btn hidden" id="submit-btn" onclick="submitQuiz()" style="background:linear-gradient(135deg,var(--green),#16a34a)">✅ Submit Quiz</button>
+            <div class="submit-btn-area">
+                <button class="check-btn" id="check-btn" onclick="checkAnswer()">Check Answer</button>
+                <button class="submit-quiz-btn hidden" id="submit-btn" onclick="submitQuiz()">📋 Submit & View Report</button>
+            </div>
             <button class="nav-btn" id="next-btn" onclick="next()">Next →</button>
         </div>
     </div>
@@ -1470,17 +1841,20 @@
         let missCount = {}, totalCorrect = 0, totalAnswered = 0;
         let inMissedMode = false, allQuestions = [];
         let showingResults = false;
-        // Store user's wrong selections per question for review
-        let wrongSelections = {}; // {idx: [selected indices]}
+        let wrongSelections = {};
+        let flaggedQuestions = JSON.parse(localStorage.getItem('cisdf_flags') || '{}');
+        let scoreHistory = JSON.parse(localStorage.getItem('cisdf_score_history') || '{}');
+        let inExamMode = false;
 
         // Timer state
         let timerInterval = null, timerSeconds = 0, timerMax = 90, timerRunning = false;
 
-        // ===== INIT =====
+        // ===== Init =====
         function init() {
             const t = localStorage.getItem('cisdf_theme') || 'dark';
             const l = localStorage.getItem('cisdf_layout') || 'comfortable';
             setTheme(t); setLayout(l);
+            missCount = JSON.parse(localStorage.getItem('cisdf_misses') || '{}');
 
             const sel = document.getElementById('cat-sel');
             sel.innerHTML = '';
@@ -1490,8 +1864,6 @@
                 total += quizCategories[k].questions.length;
                 allQuestions = allQuestions.concat(quizCategories[k].questions);
             }
-
-            // All Questions option
             const ao = document.createElement('option');
             ao.value = '__all__'; ao.textContent = `📚 All Questions (${total})`;
             sel.appendChild(ao);
@@ -1501,7 +1873,6 @@
                 o.value = k; o.textContent = quizCategories[k].name;
                 sel.appendChild(o);
             }
-
             document.getElementById('total-badge').textContent = total + ' Q';
             document.getElementById('footer-credit').textContent = `CIS-DF Quiz · ${total} Questions`;
             currentCat = sel.value;
@@ -1511,28 +1882,36 @@
         function loadCategory() {
             const sel = document.getElementById('cat-sel');
             currentCat = sel.value;
-            inMissedMode = false;
-            showingResults = false;
-            questions = currentCat === '__all__' ? allQuestions : quizCategories[currentCat].questions;
+            inMissedMode = false; showingResults = false; inExamMode = false;
+            questions = currentCat === '__all__' ? [...allQuestions] : [...quizCategories[currentCat].questions];
             idx = 0; selections = {}; checked = {}; results = {}; wrongSelections = {};
             totalCorrect = 0; totalAnswered = 0;
-            const s = localStorage.getItem('cisdf_misses');
-            missCount = s ? JSON.parse(s) : {};
             document.getElementById('total-badge').textContent = questions.length + ' Q';
             document.getElementById('quiz-view').classList.remove('hidden');
             document.getElementById('results-view').classList.remove('active');
-            updateProgress(); render(); updateWeakPanel();
-            resetTimer();
+            updateProgress(); render(); updateWeakPanel(); resetTimer();
         }
 
-        function saveMisses() { localStorage.setItem('cisdf_misses', JSON.stringify(missCount)) }
+        function saveMisses() { localStorage.setItem('cisdf_misses', JSON.stringify(missCount)); }
+        function saveFlags() { localStorage.setItem('cisdf_flags', JSON.stringify(flaggedQuestions)); }
+        function saveHistory() { localStorage.setItem('cisdf_score_history', JSON.stringify(scoreHistory)); }
 
-        // ===== RENDER (no blink) =====
+        // ===== RENDER =====
         function render() {
             const q = questions[idx];
             document.getElementById('q-num').textContent = `Q${idx + 1}`;
             document.getElementById('q-domain').textContent = q.domain;
             document.getElementById('q-text').textContent = q.question;
+
+            // Flag button
+            const flagBtn = document.getElementById('flag-btn');
+            if (flaggedQuestions[q.id]) {
+                flagBtn.textContent = '🚩';
+                flagBtn.classList.add('flagged');
+            } else {
+                flagBtn.textContent = '🏳️';
+                flagBtn.classList.remove('flagged');
+            }
 
             const tag = document.getElementById('multi-tag');
             if (q.type === 'multiple') { tag.classList.remove('hidden'); tag.textContent = `Select ${q.correct.length} answers`; }
@@ -1561,38 +1940,52 @@
                 list.appendChild(div);
             });
 
+            // Explanation
             const expArea = document.getElementById('exp-area');
             if (isChecked) {
                 const ok = results[idx] === 'correct';
                 const correctOpts = q.correct.map(c => q.options[c]).join(', ');
                 expArea.innerHTML = `<div class="exp ${ok ? 'good' : 'bad'}">
-      <strong>${ok ? '✅ Correct!' : '❌ Incorrect'}</strong>
-      ${q.explanation}
-      ${!ok ? `<br><br><em style="opacity:.7">Correct answer${q.correct.length > 1 ? 's' : ''}: ${correctOpts}</em>` : ''}
-    </div>`;
+                    <strong>${ok ? '✅ Correct!' : '❌ Incorrect'}</strong>
+                    ${q.explanation}
+                    ${!ok ? `<br><br><em style="opacity:.7">Correct answer${q.correct.length > 1 ? 's' : ''}: ${correctOpts}</em>` : ''}
+                </div>`;
             } else expArea.innerHTML = '';
 
-            // Check if all questions are answered
-            const allAnswered = Object.keys(checked).length === questions.length;
-            const isLastQuestion = idx === questions.length - 1;
+            // Hint/Explanation toggle (before answer)
+            const hintArea = document.getElementById('hint-area');
+            if (!isChecked) {
+                hintArea.innerHTML = `<button class="hint-btn" onclick="toggleHint()">💡 Show Hint</button>
+                    <div class="hint-box" id="hint-box" style="display:none">${q.explanation}</div>`;
+            } else {
+                hintArea.innerHTML = '';
+            }
 
+            // Nav
+            const isLastQuestion = idx === questions.length - 1;
             document.getElementById('prev-btn').disabled = idx === 0;
             document.getElementById('next-btn').disabled = isLastQuestion;
-            
-            // Show submit button when all questions answered and current is checked
             const submitBtn = document.getElementById('submit-btn');
-            if (allAnswered) {
-                submitBtn.classList.remove('hidden');
-                document.getElementById('check-btn').style.display = 'none';
-            } else {
-                submitBtn.classList.add('hidden');
-                document.getElementById('check-btn').style.display = '';
-            }
+            if (isLastQuestion) submitBtn.classList.remove('hidden');
+            else submitBtn.classList.add('hidden');
 
             document.getElementById('check-btn').disabled = isChecked || sel.length === 0;
             document.getElementById('check-btn').textContent = isChecked ? 'Answered ✓' : 'Check Answer';
             document.getElementById('goto-in').value = idx + 1;
             updateProgress();
+        }
+
+        function toggleHint() {
+            const box = document.getElementById('hint-box');
+            if (box) box.style.display = box.style.display === 'none' ? 'block' : 'none';
+        }
+
+        function toggleFlag() {
+            const q = questions[idx];
+            if (flaggedQuestions[q.id]) delete flaggedQuestions[q.id];
+            else flaggedQuestions[q.id] = true;
+            saveFlags();
+            render();
         }
 
         function toggleOpt(i) {
@@ -1601,7 +1994,6 @@
             if (!selections[idx]) selections[idx] = [];
             if (q.type === 'single') selections[idx] = [i];
             else { const p = selections[idx].indexOf(i); if (p >= 0) selections[idx].splice(p, 1); else selections[idx].push(i); }
-            // Only re-render options, not the whole card
             renderOpts();
         }
 
@@ -1619,8 +2011,7 @@
 
         function checkAnswer() {
             if (checked[idx]) return;
-            const q = questions[idx];
-            const sel = selections[idx] || [];
+            const q = questions[idx]; const sel = selections[idx] || [];
             if (sel.length === 0) return;
             checked[idx] = true; totalAnswered++;
             const correct = q.correct.slice().sort().join(',');
@@ -1631,10 +2022,7 @@
                 wrongSelections[idx] = sel.slice();
                 missCount[q.id] = (missCount[q.id] || 0) + 1; saveMisses();
             }
-            updateProgress(); 
-            render(); 
-            updateWeakPanel();
-            // Reset per-question timer
+            updateProgress(); render(); updateWeakPanel();
             if (timerRunning && parseInt(document.getElementById('timer-mode').value) <= 120) resetTimer(true);
         }
 
@@ -1653,6 +2041,47 @@
         function next() { if (idx < questions.length - 1) { idx++; render(); if (timerRunning && parseInt(document.getElementById('timer-mode').value) <= 120) resetTimer(true); } }
         function goTo() { const v = parseInt(document.getElementById('goto-in').value); if (v >= 1 && v <= questions.length) { idx = v - 1; render(); } }
 
+        // ===== EXAM MODE (75Q / 90min) =====
+        function startExamMode() {
+            if (!confirm('Start Timed Exam Mode?\n\n• 75 random questions from all categories\n• 90 minute time limit (72 sec/question)\n• Auto-submit when time expires\n\nYour current progress will be reset.')) return;
+            inExamMode = true; inMissedMode = false; showingResults = false;
+            // Pick 75 random questions
+            const pool = [...allQuestions];
+            for (let i = pool.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [pool[i], pool[j]] = [pool[j], pool[i]];
+            }
+            questions = pool.slice(0, Math.min(75, pool.length));
+            idx = 0; selections = {}; checked = {}; results = {}; wrongSelections = {};
+            totalCorrect = 0; totalAnswered = 0;
+            document.getElementById('total-badge').textContent = questions.length + ' Q (Exam)';
+            document.getElementById('quiz-view').classList.remove('hidden');
+            document.getElementById('results-view').classList.remove('active');
+            // Set timer to 90 minutes
+            document.getElementById('timer-mode').value = '5400';
+            document.getElementById('timer-bar').classList.remove('hidden');
+            document.getElementById('timer-toggle').classList.add('active');
+            resetTimer(); startTimer();
+            updateProgress(); render(); updateWeakPanel();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // ===== FLAGGED QUESTIONS MODE =====
+        function showFlaggedQuestions() {
+            const flagged = allQuestions.filter(q => flaggedQuestions[q.id]);
+            if (flagged.length === 0) { alert('No flagged questions! Click 🏳️ on any question to flag it.'); return; }
+            if (!confirm(`Review ${flagged.length} flagged question${flagged.length > 1 ? 's' : ''}?`)) return;
+            inMissedMode = true; showingResults = false;
+            questions = flagged;
+            idx = 0; selections = {}; checked = {}; results = {}; wrongSelections = {};
+            totalCorrect = 0; totalAnswered = 0;
+            document.getElementById('total-badge').textContent = flagged.length + ' Q (Flagged)';
+            document.getElementById('quiz-view').classList.remove('hidden');
+            document.getElementById('results-view').classList.remove('active');
+            updateProgress(); render(); updateWeakPanel();
+            window.scrollTo({ top: 0, behavior: 'smooth' }); resetTimer();
+        }
+
         // ===== RETAKE =====
         function retakeCategory() {
             if (!confirm('Reset all progress for this category?')) return;
@@ -1661,8 +2090,7 @@
             idx = 0; selections = {}; checked = {}; results = {}; wrongSelections = {};
             totalCorrect = 0; totalAnswered = 0; inMissedMode = false; showingResults = false;
             updateProgress(); render(); updateWeakPanel();
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-            resetTimer();
+            window.scrollTo({ top: 0, behavior: 'smooth' }); resetTimer();
         }
 
         function retakeMissed() {
@@ -1691,12 +2119,10 @@
 
         function removeMissedQ(qid) { delete missCount[qid]; saveMisses(); updateWeakPanel(); }
 
-        // ===== WEAK POINTS PANEL =====
+        // ===== WEAK POINTS PANEL (persisted) =====
         function updateWeakPanel() {
-            // Group missed questions by domain
             const domainMissed = {};
             const domainAnswered = {};
-            
             questions.forEach((q, i) => {
                 if (checked[i]) {
                     if (!domainAnswered[q.domain]) domainAnswered[q.domain] = 0;
@@ -1707,23 +2133,17 @@
                     }
                 }
             });
-
             const totalWrong = Object.values(domainMissed).reduce((s, arr) => s + arr.length, 0);
-            
             let html = '';
             if (totalWrong === 0) {
                 html = '<p style="color:var(--muted);font-size:.82em;padding:4px 0">No missed questions yet.</p>';
             } else {
-                // Show each domain that has missed questions
                 for (const [domain, missed] of Object.entries(domainMissed)) {
                     const answered = domainAnswered[domain] || 0;
                     html += `<div style="margin-bottom:10px">
                         <div class="domain-stat bad" onclick="this.nextElementSibling.classList.toggle('collapsed')" style="cursor:pointer;margin-bottom:4px">
-                            <span>${domain}</span>
-                            <span>${missed.length} missed / ${answered} answered</span>
-                        </div>
-                        <div class="collapsed">`;
-                    
+                            <span>${domain}</span><span>${missed.length} missed / ${answered} answered</span>
+                        </div><div class="collapsed">`;
                     missed.forEach(({ idx: wi, q, sel }) => {
                         html += `<div class="mq" id="mq-${wi}" style="margin-bottom:6px">
                             <div class="mq-top" onclick="toggleMQ(${wi})">
@@ -1734,151 +2154,233 @@
                                 <div class="mq-opts">`;
                         q.options.forEach((opt, oi) => {
                             const wasSelected = sel.includes(oi);
-                            let cls = 'neutral-opt';
-                            let icon = '·';
-                            if (wasSelected) { cls = 'was-wrong'; icon = '✗ You selected'; }
+                            const isCorr = q.correct.includes(oi);
+                            let cls = 'neutral-opt', icon = '·';
+                            if (wasSelected && !isCorr) { cls = 'was-wrong'; icon = '✗ You selected'; }
+                            else if (isCorr) { cls = 'was-correct'; icon = '✓ Correct'; }
                             html += `<div class="mq-opt ${cls}"><span>${icon}</span><span>${opt}</span></div>`;
                         });
-                        html += `</div>
-                                <div style="margin-top:8px;font-size:.78em;line-height:1.5;color:var(--muted)">${q.explanation}</div>
-                            </div>
-                        </div>`;
+                        html += `</div><div style="margin-top:8px;font-size:.78em;line-height:1.5;color:var(--muted)">${q.explanation}</div></div></div>`;
                     });
-                    
-                    html += `</div></div>`;
+                    html += '</div></div>';
                 }
             }
-            
             document.getElementById('weak-content').innerHTML = html;
             document.getElementById('missed-badge').textContent = totalWrong > 0 ? `(${totalWrong})` : '';
             document.getElementById('weak-actions').style.display = totalWrong > 0 ? 'flex' : 'none';
         }
 
         function toggleMQ(i) { document.getElementById('mq-' + i).classList.toggle('expanded'); }
-
         function togglePanel(id) {
             const b = document.getElementById(id + '-body');
             const a = document.getElementById(id + '-arrow');
             b.classList.toggle('collapsed'); a.classList.toggle('open');
         }
-
         function jumpTo(i) {
             document.getElementById('modal-bg').classList.add('hidden');
             idx = i; render(); window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
-        // ===== RESULTS PAGE =====
+        // ===== SUBMIT & REPORT (SkillCertPro Style) =====
         function submitQuiz() {
-            if (!confirm('Submit quiz and view results?')) return;
+            const unanswered = [];
+            questions.forEach((q, i) => { if (!checked[i]) unanswered.push(i + 1); });
+            if (unanswered.length > 0) {
+                showUnansweredToast(unanswered);
+                return;
+            }
+            doSubmit();
+        }
+
+        function doSubmit() {
+            const existing = document.getElementById('unanswered-toast');
+            if (existing) existing.remove();
+            // Save score history
+            const totalQs = questions.length;
+            const pct = totalQs > 0 ? Math.round(totalCorrect / totalQs * 100) : 0;
+            if (currentCat && currentCat !== '__all__') {
+                if (!scoreHistory[currentCat]) scoreHistory[currentCat] = [];
+                scoreHistory[currentCat].push({
+                    score: totalCorrect,
+                    total: totalQs,
+                    pct: pct,
+                    date: new Date().toISOString().split('T')[0]
+                });
+                if (scoreHistory[currentCat].length > 10) scoreHistory[currentCat] = scoreHistory[currentCat].slice(-10);
+                saveHistory();
+            }
+            if (timerRunning) stopTimer();
             showingResults = true;
-            displayResults();
+            displayReport();
             document.getElementById('quiz-view').classList.add('hidden');
+            document.querySelector('.bottom-section').style.display = 'none';
+            document.querySelector('.progress-area').style.display = 'none';
+            document.querySelector('.controls').style.display = 'none';
             document.getElementById('results-view').classList.add('active');
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
-        function displayResults() {
+        function showUnansweredToast(unanswered) {
+            const existing = document.getElementById('unanswered-toast');
+            if (existing) existing.remove();
+            const toast = document.createElement('div');
+            toast.className = 'unanswered-toast'; toast.id = 'unanswered-toast';
+            let chips = unanswered.map(n => `<span class="unanswered-chip" onclick="jumpToQuestion(${n-1})" title="Go to Q${n}">Q${n}</span>`).join('');
+            toast.innerHTML = `<h4>⚠️ ${unanswered.length} question${unanswered.length > 1 ? 's' : ''} not answered</h4>
+                <p style="font-size:.82em;color:var(--muted);margin-bottom:8px">Click a question to answer it, or submit anyway:</p>
+                <div class="unanswered-list">${chips}</div>
+                <div style="display:flex;gap:8px;margin-top:8px">
+                    <button class="sm-btn" onclick="this.closest('.unanswered-toast').remove()" style="flex:1">Answer Missing</button>
+                    <button class="sm-btn primary" onclick="doSubmit()" style="flex:1">Submit Anyway →</button>
+                </div>`;
+            document.body.appendChild(toast);
+        }
+
+        function jumpToQuestion(i) {
+            const toast = document.getElementById('unanswered-toast');
+            if (toast) toast.remove();
+            idx = i; render(); window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        // ===== DISPLAY REPORT (SkillCertPro flat style) =====
+        function displayReport() {
             const score = totalCorrect;
-            const total = totalAnswered;
-            const pct = total > 0 ? Math.round(score / total * 100) : 0;
+            const totalQs = questions.length;
+            const wrongCount = totalAnswered - score;
+            const unansweredCount = totalQs - totalAnswered;
+            const pct = totalQs > 0 ? Math.round(score / totalQs * 100) : 0;
 
-            document.getElementById('results-score-display').textContent = `${score} / ${total}`;
-            const scoreEl = document.getElementById('results-score-display').previousElementSibling;
-            scoreEl.classList.remove('pass', 'fail');
-            if (pct >= 70) scoreEl.classList.add('pass');
-            else if (pct < 50) scoreEl.classList.add('fail');
-
-            document.getElementById('results-correct').textContent = score;
-            document.getElementById('results-wrong').textContent = total - score;
-            document.getElementById('results-pct').textContent = pct + '%';
+            const catSel = document.getElementById('cat-sel');
+            const catName = inExamMode ? 'Timed Exam Mode (75 Questions / 90 min)' : catSel.options[catSel.selectedIndex].textContent;
+            document.getElementById('report-cat-name').textContent = catName;
+            document.getElementById('report-score').textContent = `${score} / ${totalQs}`;
+            document.getElementById('report-score').className = 'report-big-score ' + (pct >= 70 ? 'pass' : 'fail');
+            document.getElementById('rpt-correct').textContent = score;
+            document.getElementById('rpt-wrong').textContent = wrongCount;
+            document.getElementById('rpt-skipped').textContent = unansweredCount;
+            document.getElementById('rpt-pct').textContent = pct + '%';
+            document.getElementById('rpt-pass-fail').innerHTML = pct >= 70
+                ? '<span style="color:var(--green)">✅ PASSED (≥70%)</span>'
+                : '<span style="color:var(--red)">❌ FAILED (Need 70%)</span>';
 
             let html = '';
             questions.forEach((q, i) => {
                 const sel = selections[i] || [];
+                const wasAnswered = checked[i];
                 const isCorrect = results[i] === 'correct';
-                const cardClass = isCorrect ? 'correct' : 'wrong';
+                const isWrong = results[i] === 'wrong';
 
-                html += `<div class="result-card ${cardClass}">
-      <div class="result-q-num">Question ${i + 1} • ${q.domain}</div>
-      <div class="result-q-text">${q.question}</div>
-      <div class="result-status ${cardClass}">${isCorrect ? '✅ Correct' : '❌ Incorrect'}</div>
-      
-      <div class="result-opts-wrap">`;
+                let cardClass = 'correct-item';
+                let verdict = '<span class="report-verdict correct">Correct</span>';
+                if (!wasAnswered) {
+                    cardClass = 'unanswered-item';
+                    verdict = '<span class="report-verdict unanswered">Not Answered</span>';
+                } else if (isWrong) {
+                    cardClass = 'wrong-item';
+                    verdict = '<span class="report-verdict wrong">Incorrect</span>';
+                }
 
-                // Show all options with markings
+                html += `<div class="report-item ${cardClass}">
+                    <div class="report-q-head">
+                        <span class="report-q-num">${i + 1}. Question • ${q.domain}</span>
+                        ${verdict}
+                    </div>
+                    <div class="report-q-text">${q.question}</div>`;
+
+                if (q.type === 'multiple') {
+                    html += `<div style="font-size:.7em;font-weight:700;color:var(--yellow);margin-bottom:6px">Select ${q.correct.length} answers</div>`;
+                }
+
+                // Show ALL options with clear labels
                 q.options.forEach((opt, oi) => {
-                    const isCorrectOpt = q.correct.includes(oi);
-                    const wasSelected = sel.includes(oi);
-                    let optClass = '';
-                    let mark = '·';
+                    const isCorr = q.correct.includes(oi);
+                    const wasSel = sel.includes(oi);
+                    let cls = '', icon = '';
 
-                    if (isCorrectOpt && wasSelected) {
-                        optClass = 'correct-ans';
-                        mark = '✓';
-                    } else if (wasSelected && !isCorrectOpt) {
-                        optClass = 'wrong-ans';
-                        mark = '✗';
-                    } else if (isCorrectOpt) {
-                        optClass = 'correct-ans';
-                        mark = '✓';
-                    } else if (wasSelected) {
-                        optClass = 'wrong-ans';
-                        mark = '✗';
+                    if (!wasAnswered) {
+                        if (isCorr) { cls = 'is-correct'; icon = '✓'; }
+                        else icon = '·';
+                    } else if (wasSel && isCorr) {
+                        cls = 'your-correct'; icon = '✓ Your Answer (Correct)';
+                    } else if (wasSel && !isCorr) {
+                        cls = 'your-wrong'; icon = '✗ Your Answer (Wrong)';
+                    } else if (isCorr) {
+                        cls = 'is-correct'; icon = '✓ Correct Answer';
                     } else {
-                        optClass = '';
-                        mark = '·';
+                        icon = '·';
                     }
 
-                    html += `<div class="result-opt ${optClass}${wasSelected && !isCorrectOpt ? ' selected' : ''}">
-        <span class="result-opt-mark">${mark}</span>
-        <span>${opt}</span>
-      </div>`;
+                    html += `<div class="report-opt ${cls}">
+                        <span class="report-opt-icon">${icon}</span>
+                        <span>${opt}</span>
+                    </div>`;
                 });
 
-                html += `</div>
-      <div class="result-explanation">
-        <strong>${isCorrect ? 'Explanation:' : 'Why this is wrong:'}</strong>
-        <div style="margin-top:5px">${q.explanation}</div>
-        ${!isCorrect ? `<div style="margin-top:8px;font-weight:600">Correct: ${q.correct.map(c => q.options[c]).join(', ')}</div>` : ''}
-      </div>
-    </div>`;
+                // Explanation - always shown, no dropdown
+                const expTitle = isWrong ? 'Why it is wrong:' : (!wasAnswered ? 'Correct Answer Explanation:' : 'Why it is correct:');
+                html += `<div class="report-explain">
+                    <strong>${expTitle}</strong>
+                    ${q.explanation}
+                </div>`;
+
+                if (isWrong || !wasAnswered) {
+                    html += `<div class="report-correct-box">✅ Correct: ${q.correct.map(c => q.options[c]).join(' | ')}</div>`;
+                }
+
+                html += '</div>';
             });
 
-            document.getElementById('results-list').innerHTML = html;
+            document.getElementById('report-questions').innerHTML = html;
+        }
+
+        function retryMissedFromReport() {
+            const missed = [];
+            questions.forEach((q, i) => { if (results[i] === 'wrong') missed.push(q); });
+            if (missed.length === 0) { alert('No missed questions to retry!'); return; }
+            if (!confirm(`Retry ${missed.length} missed question${missed.length > 1 ? 's' : ''}?`)) return;
+            inMissedMode = true; showingResults = false;
+            questions = missed;
+            idx = 0; selections = {}; checked = {}; results = {}; wrongSelections = {};
+            totalCorrect = 0; totalAnswered = 0;
+            document.getElementById('total-badge').textContent = missed.length + ' Q (Retry)';
+            restoreQuizUI();
+            updateProgress(); render(); updateWeakPanel();
+            window.scrollTo({ top: 0, behavior: 'smooth' }); resetTimer();
+        }
+
+        function downloadPDF() {
+            const catSel = document.getElementById('cat-sel');
+            const catName = catSel.options[catSel.selectedIndex].textContent;
+            const origTitle = document.title;
+            document.title = `CIS-DF Report - ${catName} - ${new Date().toLocaleDateString()}`;
+            window.print();
+            document.title = origTitle;
+        }
+
+        function restoreQuizUI() {
+            document.querySelector('.bottom-section').style.display = '';
+            document.querySelector('.progress-area').style.display = '';
+            document.querySelector('.controls').style.display = '';
+            document.getElementById('results-view').classList.remove('active');
+            document.getElementById('quiz-view').classList.remove('hidden');
         }
 
         function backToQuiz() {
             showingResults = false;
-            document.getElementById('results-view').classList.remove('active');
-            document.getElementById('quiz-view').classList.remove('hidden');
+            restoreQuizUI();
             window.scrollTo({ top: 0, behavior: 'smooth' });
         }
 
         function retakeQuiz() {
             if (!confirm('Retake this category? All progress will be lost.')) return;
             showingResults = false;
-            document.getElementById('results-view').classList.remove('active');
-            document.getElementById('quiz-view').classList.remove('hidden');
-            
-            // Reset state
-            idx = 0;
-            selections = {};
-            checked = {};
-            results = {};
-            wrongSelections = {};
-            totalCorrect = 0;
-            totalAnswered = 0;
-
-            questions.forEach(q => {
-                if (missCount[q.id]) delete missCount[q.id];
-            });
+            restoreQuizUI();
+            idx = 0; selections = {}; checked = {}; results = {}; wrongSelections = {};
+            totalCorrect = 0; totalAnswered = 0;
+            questions.forEach(q => { if (missCount[q.id]) delete missCount[q.id]; });
             saveMisses();
-
-            updateProgress();
-            render();
-            updateWeakPanel();
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-            resetTimer();
+            updateProgress(); render(); updateWeakPanel();
+            window.scrollTo({ top: 0, behavior: 'smooth' }); resetTimer();
         }
 
         // ===== WEAK MODAL =====
@@ -1891,10 +2393,26 @@
             const pctAll = totalAnswered > 0 ? Math.round(totalCorrect / totalAnswered * 100) : 0;
             const box = document.getElementById('modal-box');
             box.classList.remove('wide');
+
+            // Score history for current category
+            let historyHtml = '';
+            if (currentCat && scoreHistory[currentCat] && scoreHistory[currentCat].length > 0) {
+                const hist = scoreHistory[currentCat];
+                historyHtml = '<div style="margin-top:10px;padding:10px 14px;border-radius:10px;background:var(--surface);border:1px solid var(--border)"><div style="font-size:.78em;font-weight:700;color:var(--muted);margin-bottom:6px">📈 Score History</div>';
+                hist.forEach((h, i) => {
+                    const trend = i > 0 ? (h.pct > hist[i-1].pct ? '↑' : h.pct < hist[i-1].pct ? '↓' : '→') : '';
+                    const tClass = trend === '↑' ? 'up' : trend === '↓' ? 'down' : '';
+                    historyHtml += `<div style="font-size:.76em;display:flex;justify-content:space-between;padding:2px 0">
+                        <span>${h.date}</span><span class="score-trend ${tClass}">${h.pct}% (${h.score}/${h.total}) ${trend}</span>
+                    </div>`;
+                });
+                historyHtml += '</div>';
+            }
+
             let html = `<h2>📊 Performance</h2>
-    <div style="padding:10px 14px;border-radius:10px;background:var(--accent-glow);border:1px solid rgba(124,92,252,.2);margin-bottom:14px">
-      <div style="font-size:.84em;font-weight:700">Overall: ${totalCorrect}/${totalAnswered} (${pctAll}%) · ${questions.length - totalAnswered} remaining</div>
-    </div>`;
+                <div style="padding:10px 14px;border-radius:10px;background:var(--accent-glow);border:1px solid rgba(124,92,252,.2);margin-bottom:14px">
+                    <div style="font-size:.84em;font-weight:700">Overall: ${totalCorrect}/${totalAnswered} (${pctAll}%) · ${questions.length - totalAnswered} remaining</div>
+                </div>`;
             html += '<div style="display:flex;flex-direction:column;gap:4px;margin-bottom:14px">';
             for (const [d, s] of Object.entries(ds)) {
                 const pct = s.t > 0 ? Math.round(s.c / s.t * 100) : 0;
@@ -1904,7 +2422,15 @@
                 html += `<div class="domain-stat ${cls}"${clickAttr}><span>${d}${s.w > 0 ? ' →' : ''}</span><span>${s.c}/${s.t} (${pct}%) · ${s.w} missed</span></div>`;
             }
             html += '</div>';
-            html += '<button class="sm-btn primary" style="margin-top:6px;width:100%" onclick="document.getElementById(\'modal-bg\').classList.add(\'hidden\')">Close</button>';
+            html += historyHtml;
+
+            // Flagged count
+            const flagCount = Object.keys(flaggedQuestions).length;
+            if (flagCount > 0) {
+                html += `<div style="margin-top:10px;font-size:.8em;color:var(--yellow)">🚩 ${flagCount} flagged question${flagCount > 1 ? 's' : ''}</div>`;
+            }
+
+            html += '<button class="sm-btn primary" style="margin-top:10px;width:100%" onclick="document.getElementById(\'modal-bg\').classList.add(\'hidden\')">Close</button>';
             box.innerHTML = html;
             document.getElementById('modal-bg').classList.remove('hidden');
         }
@@ -1917,41 +2443,32 @@
                 }
             });
             if (missed.length === 0) return;
-
             const box = document.getElementById('modal-box');
             box.classList.add('wide');
-
             let html = `<div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;flex-wrap:wrap;gap:8px">
                 <h2 style="margin:0">❌ ${domain}</h2>
                 <div style="display:flex;gap:6px">
-                    <button class="sm-btn" onclick="copyDrillContent()">📋 Copy All</button>
+                    <button class="sm-btn" onclick="copyDrillContent()">📋 Copy</button>
                     <button class="sm-btn" onclick="showWeakModal()">← Back</button>
                 </div>
             </div>
-            <div style="font-size:.8em;color:var(--muted);margin-bottom:12px">${missed.length} missed question${missed.length > 1 ? 's' : ''}</div>
+            <div style="font-size:.8em;color:var(--muted);margin-bottom:12px">${missed.length} missed</div>
             <div id="drill-content">`;
-
             missed.forEach(({ idx: wi, q, sel }) => {
                 html += `<div class="drill-q">
                     <div style="font-size:.72em;color:var(--muted);margin-bottom:4px">Q${wi + 1}</div>
                     <div class="drill-q-text">${q.question}</div>`;
-
                 q.options.forEach((opt, oi) => {
                     const wasSelected = sel.includes(oi);
                     const isCorrect = q.correct.includes(oi);
-                    let cls = '';
-                    let label = '';
+                    let cls = '', label = '';
                     if (wasSelected && !isCorrect) { cls = 'your-pick'; label = '✗ Your answer: '; }
                     else if (isCorrect) { cls = 'right-ans'; label = '✓ Correct: '; }
                     html += `<div class="drill-opt ${cls}"><span>${label}${opt}</span></div>`;
                 });
-
-                html += `<div class="drill-exp"><strong>Explanation:</strong> ${q.explanation}</div>
-                </div>`;
+                html += `<div class="drill-exp"><strong>Explanation:</strong> ${q.explanation}</div></div>`;
             });
-
-            html += `</div>
-            <button class="sm-btn primary" style="margin-top:12px;width:100%" onclick="document.getElementById('modal-bg').classList.add('hidden')">Close</button>`;
+            html += `</div><button class="sm-btn primary" style="margin-top:12px;width:100%" onclick="document.getElementById('modal-bg').classList.add('hidden')">Close</button>`;
             box.innerHTML = html;
         }
 
@@ -1960,7 +2477,7 @@
             if (!el) return;
             navigator.clipboard.writeText(el.innerText).then(() => {
                 const btns = document.querySelectorAll('.sm-btn');
-                btns.forEach(b => { if (b.textContent.includes('Copy')) { b.textContent = '✅ Copied!'; setTimeout(() => { b.textContent = '📋 Copy All'; }, 1500); }});
+                btns.forEach(b => { if (b.textContent.includes('Copy')) { b.textContent = '✅ Copied!'; setTimeout(() => { b.textContent = '📋 Copy'; }, 1500); }});
             });
         }
 
@@ -1976,8 +2493,7 @@
         }
 
         function startStopTimer() {
-            if (timerRunning) stopTimer();
-            else startTimer();
+            if (timerRunning) stopTimer(); else startTimer();
         }
 
         function startTimer() {
@@ -1988,8 +2504,22 @@
                 timerSeconds--;
                 if (timerSeconds <= 0) {
                     stopTimer(); timerSeconds = 0;
-                    // Auto-check or alert
-                    if (parseInt(document.getElementById('timer-mode').value) <= 120) {
+                    if (inExamMode) {
+                        alert('⏱ Exam time is up! Your quiz will be submitted now.');
+                        // Force submit
+                        questions.forEach((q, i) => {
+                            if (!checked[i]) {
+                                checked[i] = true;
+                                totalAnswered++;
+                                results[i] = 'wrong';
+                            }
+                        });
+                        showingResults = true;
+                        displayReport();
+                        document.getElementById('quiz-view').classList.add('hidden');
+                        document.getElementById('results-view').classList.add('active');
+                        window.scrollTo({ top: 0, behavior: 'smooth' });
+                    } else if (parseInt(document.getElementById('timer-mode').value) <= 120) {
                         alert('⏱ Time\'s up for this question!');
                     } else {
                         alert('⏱ Exam time is up!');
@@ -2022,7 +2552,6 @@
             disp.textContent = `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
             const pct = timerMax > 0 ? (timerSeconds / timerMax * 100) : 0;
             fill.style.width = pct + '%';
-            // Color warning
             disp.classList.remove('warn', 'danger');
             fill.classList.remove('warn', 'danger');
             if (pct < 20) { disp.classList.add('danger'); fill.classList.add('danger'); }
@@ -2042,7 +2571,6 @@
             document.getElementById('lt-compact').classList.toggle('active', l === 'compact');
         }
 
-        // ===== HOME =====
         function goHome() {
             showingResults = false;
             document.getElementById('results-view').classList.remove('active');
@@ -2059,6 +2587,7 @@
             if (e.key === 'ArrowLeft') prev();
             else if (e.key === 'ArrowRight') next();
             else if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); checkAnswer(); }
+            else if (e.key === 'f' || e.key === 'F') toggleFlag();
         });
 
         init();
